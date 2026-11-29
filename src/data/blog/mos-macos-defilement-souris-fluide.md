@@ -135,6 +135,8 @@ Si rien de tout ça ne marche, quitte complètement Mos (pas juste fermer la fen
 
 💡 À lire aussi : [AeroSpace macOS : le tiling façon i3 sans désactiver SIP](/aerospace-macos-tiling-sans-sip/), dans la même veine que cet article.
 
+💡 À lire aussi : [SketchyBar macOS : la barre des menus entièrement scriptable](/sketchybar-macos-barre-statut-scriptable/), dans la même veine que cet article.
+
 ## Conclusion
 
 Mos résout un problème précis et irritant : le défilement saccadé d'une souris classique sur macOS. Installation en une commande, configuration fine par axe et par app, remapping de boutons en bonus, le tout en open source et sans service en arrière-plan intrusif.

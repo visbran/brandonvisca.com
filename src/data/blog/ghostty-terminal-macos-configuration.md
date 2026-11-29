@@ -155,6 +155,8 @@ Quelques soucis récurrents quand on configure Ghostty macOS pour la première f
 
 **macOS bloque le lancement au premier démarrage.** Si tu as téléchargé le DMG en dehors du site officiel ou via un mirror non vérifié, Gatekeeper peut refuser l'ouverture. Réinstalle depuis le DMG officiel ou via Homebrew, les deux sources sont signées et notarisées.
 
+💡 À lire aussi : [SketchyBar macOS : la barre des menus entièrement scriptable](/sketchybar-macos-barre-statut-scriptable/), dans la même veine que cet article.
+
 ## Conclusion
 
 Ghostty macOS, au quotidien, n'est pas une révolution qui va faire disparaître iTerm2 du jour au lendemain, mais c'est clairement l'option la plus intéressante si tu veux un terminal natif, rapide, gratuit, et dont toute la config tient dans un fichier texte que tu peux versionner avec le reste de tes dotfiles.
