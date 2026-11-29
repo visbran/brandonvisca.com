@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-11-28
-# Total articles : 262
+# Dernière mise à jour : 2026-11-29
+# Total articles : 263
+
+## SketchyBar macOS : la barre des menus entièrement scriptable
+URL: https://brandonvisca.com/sketchybar-macos-barre-statut-scriptable/
+Description: SketchyBar macOS remplace ta barre de menus par une interface scriptable en bash ou Lua, avec widgets, icônes et intégration yabai ou AeroSpace.
+Tags: macos, menu-bar, terminal, homebrew, intermediaire
+Publié: 2026-11-29T11:01:24+01:00
 
 ## iTop Docker : CMDB et gestion de parc ITSM
 URL: https://brandonvisca.com/itop-docker-cmdb-gestion-parc/
