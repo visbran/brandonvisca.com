@@ -107,6 +107,8 @@ Elle est payante, avec un achat unique en formule Basic et deux formules annuell
 
 Mon avis : commence par KeyClu. Si après deux semaines la recherche et le panneau persistant te suffisent, tu as réglé le problème pour zéro euro. Le jour où tu veux vraiment fabriquer et gérer tes raccourcis, tu seras de toute façon mieux servi par [Raycast](/raycast-macos-outil-productivite-ultime/) côté lancement d'actions, ou par [rcmd pour basculer entre tes apps avec ⌘ plus une lettre](/rcmd-alternative-cmd-tab-macos/), deux outils qui couvrent des besoins que ni KeyCue ni KeyClu ne visent.
 
+💡 À lire aussi : [Ice macOS et Thaw : l'alternative à Bartender gratuite pour ta barre de menu](/ice-macos-gestionnaire-barre-menu-gratuit-2025/), dans la même veine que cet article.
+
 ## Conclusion
 
 CheatSheet a rendu de fiers services pendant plus de dix ans, et son abandon depuis Sonoma explique la moitié des « ça ne marche plus chez moi » qu'on lit encore sur les forums. Inutile d'aller chercher un vieil installeur sur un site de téléchargement douteux : il ne se lancera pas.

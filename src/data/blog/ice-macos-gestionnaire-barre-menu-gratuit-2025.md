@@ -1,8 +1,8 @@
 ---
-title: "Ice macOS : remplace Bartender gratuitement et organise ta barre de menu"
-description: Ice macOS remplace Bartender gratuitement. Gère ta barre de menu avec sections, hotkeys et personnalisation visuelle. Guide installation + configuration.
+title: "Ice macOS et Thaw : l'alternative à Bartender gratuite pour ta barre de menu"
+description: "Ice macOS n'est plus maintenu : Thaw, son fork gratuit, prend le relais. Installation, configuration de ta barre de menu et comparatif avec Bartender."
 pubDatetime: "2025-09-22T22:25:45+02:00"
-modDatetime: 2026-04-19 00:00:00+01:00
+modDatetime: "2026-12-01T16:35:00+01:00"
 author: Brandon Visca
 tags:
   - macos
@@ -14,20 +14,22 @@ draft: false
 focusKeyword: ice macOS
 faqs:
   - question: "Ice est-il vraiment gratuit ?"
-    answer: "Oui, 100% gratuit et open-source (GPL-3.0). Aucune version payante, aucun abonnement. Code auditable sur GitHub."
+    answer: "Oui, 100% gratuit et open-source (GPL-3.0). Aucune version payante, aucun abonnement. Même chose pour Thaw, son successeur, sous la même licence."
   - question: "Ice est-il compatible macOS Sequoia ?"
-    answer: "Oui. Ice est compatible macOS 14 Sonoma, 15 Sequoia, et la beta macOS 26 Tahoe. Mises à jour régulières du développeur."
+    answer: "Oui, Ice 0.11.12 tourne sur macOS 14 Sonoma et 15 Sequoia. Pour macOS 26 Tahoe et macOS 27, Ice n'a sorti que des préversions de test et n'est plus maintenu : passe à Thaw."
   - question: "Quelle différence entre Ice et Bartender ?"
-    answer: "Bartender coûte 20$, Ice est gratuit et open-source. Ice couvre 95% des cas d'usage Bartender avec sections multiples et personnalisation visuelle."
+    answer: "Bartender est payant (tarifs sur macbartender.com). Ice est gratuit et open-source mais à l'arrêt depuis 2025. Thaw, son fork, offre les mêmes bases gratuitement et reste maintenu."
   - question: "Ice ralentit-il macOS ?"
     answer: "Non. Ice est développé en Swift natif, très léger. Aucun impact perceptible sur les performances, même sur MacBook Intel."
   - question: "Ice fonctionne-t-il avec l'encoche du MacBook Pro ?"
-    answer: "Oui. La fonctionnalité Ice Bar est spécialement conçue pour gérer l'espace autour de l'encoche du MacBook Pro."
+    answer: "Oui. La fonctionnalité Ice Bar affiche les icônes cachées par l'encoche dans une barre à part. Thaw propose la même chose avec la Thaw Bar."
+  - question: "Thaw remplace-t-il Ice ?"
+    answer: "Oui. Thaw 2 est un fork d'Ice, gratuit et sous GPL-3.0, maintenu activement. Thaw 2.1 cible macOS 26 Tahoe, Thaw 3 (en bêta) macOS 27. Installation : brew install --cask thaw."
 ---
 > 💡 **TL;DR**
 > - Ice macOS remplace Bartender gratuitement : sections cachées, hotkeys, personnalisation visuelle
-> - Installation en 30 secondes via Homebrew, compatible macOS 14 Sonoma jusqu'à Sequoia
-> - Open-source (GPL-3.0), développé activement par Jordan Baird
+> - Ice n'est plus maintenu (dernier commit en septembre 2025) : sur macOS 26 et 27, passe à Thaw, son fork open source
+> - Installation en 30 secondes via Homebrew : `jordanbaird-ice` jusqu'à Sequoia, `thaw` sur Tahoe
 
 ---
 
@@ -37,7 +39,7 @@ Si ta **barre de menu macOS** ressemble à une rave party d'icônes, t'es pas se
 
 Le problème est concret : **chaque pixel compte**, surtout sur les MacBook Pro avec leur encoche. Quand ta barre de menu déborde, tu perds du temps à chercher l'icône qui te manque et l'interface devient illisible.
 
-Bartender résolvait ça depuis des années. À 20$ et avec la controverse de 2024 sur son rachat opaque, il a perdu pas mal de fans. Ice arrive en 2025 comme l'alternative évidente : gratuit, open-source, et aussi complet.
+Bartender résolvait ça depuis des années. Payant, et plombé par la controverse de 2024 sur son rachat opaque, il a perdu pas mal de fans. Ice s'est imposé comme l'alternative évidente : gratuit, open-source, et aussi complet. Petit souci : Ice est aujourd'hui à l'arrêt, et c'est Thaw, son fork, qui prend la relève.
 
 ## Table des matières
 
@@ -45,7 +47,7 @@ Bartender résolvait ça depuis des années. À 20$ et avec la controverse de 20
 
 **Ice** est développé par Jordan Baird, un développeur indépendant. Lancé en open-source sous licence GPL-3.0, le projet a pris rapidement de l'ampleur après les polémiques autour de Bartender.
 
-J'utilise Ice au quotidien depuis la version 0.8 sur mon MacBook Pro M3. La progression est régulière et les fonctionnalités s'accumulent sans alourdir l'app.
+J'utilise Ice au quotidien depuis la version 0.8 sur mon MacBook Pro M3. La progression a été régulière jusqu'à la 0.11.12 (octobre 2024), puis le projet s'est arrêté. On en reparle plus bas.
 
 Ce que Ice fait que le macOS natif ne fait pas :
 
@@ -62,7 +64,7 @@ Ce que Ice fait que le macOS natif ne fait pas :
 
 ### Méthode 1 : Homebrew (recommandée)
 
-Si t'as déjà [installé Homebrew](https://brandonvisca.com/installation-homebrew-macos/) :
+Si t'as déjà [installé Homebrew](/installation-homebrew-macos/) :
 
 ```bash
 brew install --cask jordanbaird-ice
@@ -161,20 +163,57 @@ Ice propose quelques comportements automatiques pratiques :
 
 Tout ça dans **Ice Settings > General**.
 
-## Comparaison : Ice vs Bartender vs Hidden Bar
+## Thaw : le successeur d'Ice
 
-| Critère | Ice | Bartender 5 | Hidden Bar |
-|---|---|---|---|
-| **Prix** | Gratuit | 20$ | Gratuit |
-| **Open-source** | ✅ GPL-3.0 | ❌ | ❌ |
-| **Sections multiples** | ✅ 3 sections | ✅ | ❌ 1 seule |
-| **Personnalisation visuelle** | ✅ | ✅ | ❌ |
-| **Hotkeys** | ✅ | ✅ | Basique |
-| **Ice Bar (encoche)** | ✅ | ❌ | ❌ |
-| **Compatibilité Sequoia** | ✅ | ✅ | ⚠️ Partiel |
-| **Développement actif** | ✅ | ✅ | ⚠️ Lent |
+Ice n'avance plus. Dernière version stable : 0.11.12, en octobre 2024. Deux préversions de test pour Tahoe ont suivi en 2025, puis plus rien : dernier commit le 20 septembre 2025.
 
-Hidden Bar est trop limité pour un usage sérieux. Bartender est solide mais payant, et la controverse du rachat en 2024 a refroidi beaucoup d'utilisateurs. Ice est aujourd'hui la meilleure option par défaut.
+La relève s'appelle **[Thaw](https://www.getthaw.app)**. Sa propre FAQ le dit sans détour : Thaw 2 est un fork d'Ice, Thaw 3 est une réécriture. Jordan Baird reste d'ailleurs le premier contributeur de l'historique du [dépôt GitHub](https://github.com/thaw-app/Thaw). Même licence GPL-3.0, toujours gratuit, sans compte ni abonnement. Et là, ça bouge : Thaw 2.0 en août 2026, 2.1 en octobre, la 3.0 en bêta.
+
+### Quelle version pour ton Mac
+
+| macOS | Version de Thaw | Installation |
+|---|---|---|
+| **macOS 27** | Thaw 3 (bêta) | `brew install --cask thaw@beta` |
+| **macOS 26 Tahoe** | Thaw 2.1 | `brew install --cask thaw` |
+| **macOS 14 ou 15** | Thaw 1.3.0-beta.1 | [GitHub Releases](https://github.com/thaw-app/Thaw/releases) |
+
+Sur Sequoia ou Sonoma, Ice 0.11.12 marche toujours. Thaw n'y propose qu'une vieille bêta, donc rien ne presse.
+
+Avant d'installer Thaw, quitte et désinstalle Ice : les deux se marchent dessus, et Thaw détecte Ice comme app en conflit.
+
+```bash
+brew uninstall --cask jordanbaird-ice
+brew install --cask thaw
+```
+
+### Ce qui change par rapport à Ice
+
+- **Thaw Bar** : l'équivalent de l'Ice Bar. Les icônes que l'encoche masquerait s'affichent dans une barre à part, juste en dessous.
+- **Groupes** : des icônes qui bougent et se cachent ensemble, même d'une section à l'autre.
+- **Profils** : tu enregistres tout un réglage et tu bascules d'un raccourci, ou tu le lies à un écran.
+- **Déclencheurs** (2.1) : une icône apparaît quand la batterie baisse, qu'une app tourne, qu'un VPN monte ou qu'un Focus s'active.
+- **Zen Mode** : ferme toute la barre de menu avec un seul raccourci.
+- **Recherche au clavier** : retrouve n'importe quelle icône, même cachée.
+- **Liens `thaw://`** : chaque action se pilote depuis Raycast, Raccourcis ou un script shell.
+- **Enregistrement d'écran optionnel** depuis la 2.1 : sans cette permission, Thaw affiche l'icône de l'app au lieu d'un aperçu.
+
+## Ice vs Bartender : lequel choisir ?
+
+Bartender (version 7 pour macOS 27, version 6 pour Tahoe) est payant : licence unique par version majeure ou abonnement Pro annuel, au prix affiché sur [macbartender.com](https://www.macbartender.com/purchase/). Ice est gratuit et open source (GPL-3.0), mais son développement est à l'arrêt : dernière version stable 0.11.12 en octobre 2024, aucun commit depuis septembre 2025, et les correctifs pour macOS 27 attendent toujours en pull request.
+
+| Critère | Ice | Thaw | Bartender | Hidden Bar |
+|---|---|---|---|---|
+| **Prix** | Gratuit | Gratuit | Payant | Gratuit |
+| **Open-source** | ✅ GPL-3.0 | ✅ GPL-3.0 | ❌ | ✅ MIT |
+| **Sections multiples** | ✅ 3 sections | ✅ + groupes | ✅ | ❌ 1 seule |
+| **Personnalisation visuelle** | ✅ | ✅ | ✅ | ❌ |
+| **Hotkeys** | ✅ | ✅ | ✅ | Basique |
+| **Barre sous l'encoche** | ✅ Ice Bar | ✅ Thaw Bar | ❌ | ❌ |
+| **Compatibilité Sequoia** | ✅ | ⚠️ Bêta 1.3 | ✅ | ⚠️ Partiel |
+| **macOS 26 / 27** | ⚠️ Préversions de test | ✅ 2.1 / 3.0 bêta | ✅ 6 / 7 | Non testé |
+| **Développement actif** | ❌ À l'arrêt depuis 2025 | ✅ | ✅ | ✅ |
+
+Hidden Bar est trop limité pour un usage sérieux. Bartender est solide mais payant, et la controverse du rachat en 2024 a refroidi beaucoup d'utilisateurs. Ice a longtemps été la meilleure option par défaut. Sur Sequoia, il fait encore le job. Sur Tahoe et macOS 27, c'est Thaw qu'il te faut : même base, gratuit, et maintenu.
 
 ## Tips pour optimiser ton workflow
 
@@ -199,7 +238,7 @@ Combine Ice avec l'app Raccourcis macOS pour des workflows contextuels :
 
 ### 4. Intégration avec ton setup
 
-Si t'utilises [iTerm2](https://brandonvisca.com/iterm2-guide-configuration-macos-2025/) et [Oh My Zsh](https://brandonvisca.com/installation-oh-my-zsh-powerlevel10k-guide-complet/), Ice complète bien l'environnement. Et si tu cherches à nettoyer aussi les apps installées, [AppCleaner](https://brandonvisca.com/appcleaner-mac-alternative-gratuite-cleanmymac/) fait ça gratuitement.
+Si t'utilises [iTerm2](/iterm2-guide-configuration-macos-2025/) et [Oh My Zsh](/installation-oh-my-zsh-powerlevel10k-guide-complet/), Ice complète bien l'environnement. Et si tu cherches à nettoyer aussi les apps installées, [AppCleaner](/appcleaner-mac-alternative-gratuite-cleanmymac/) fait ça gratuitement.
 
 ## Troubleshooting
 
@@ -221,23 +260,23 @@ Si t'utilises [iTerm2](https://brandonvisca.com/iterm2-guide-configuration-macos
 
 ## Conclusion
 
-Ice macOS, c'est l'outil que la communauté attendait après les polémiques Bartender. Gratuit, open-source, actif, et fonctionnellement équivalent à ce que tu payais 20$ avant.
+Ice macOS, c'est l'outil que la communauté attendait après les polémiques Bartender. Gratuit, open-source, et fonctionnellement équivalent à ce que tu payais avant. Seul hic : il n'est plus maintenu.
 
-Installe-le maintenant via Homebrew, passe 5 minutes à configurer tes sections, et ta barre de menu ne ressemblera plus jamais à un bazar.
+Sur Sequoia, Ice fait toujours le travail. Sur Tahoe ou macOS 27, installe Thaw via Homebrew, passe 5 minutes à configurer tes sections, et ta barre de menu ne ressemblera plus jamais à un bazar.
 
 ## FAQ Ice macOS
 
 **Ice est-il vraiment gratuit ?**
 
-Oui, 100% gratuit et open-source (GPL-3.0). Aucune version Pro, aucun abonnement. Le développeur accepte des dons sur GitHub mais l'app est entièrement fonctionnelle sans payer.
+Oui, 100% gratuit et open-source (GPL-3.0). Aucune version Pro, aucun abonnement. Thaw, son successeur, garde la même licence et reste gratuit.
 
 **Ice est-il compatible macOS Sequoia ?**
 
-Oui. Ice supporte macOS 14 Sonoma, 15 Sequoia, et est testé sur la beta macOS 26 Tahoe. Les mises à jour suivent les nouvelles versions macOS rapidement.
+Oui, Ice 0.11.12 tourne sur macOS 14 Sonoma et 15 Sequoia. Pour macOS 26 Tahoe et macOS 27, Ice n'a sorti que des préversions de test et n'est plus maintenu : passe à Thaw.
 
 **Quelle différence entre Ice et Bartender ?**
 
-Bartender coûte 20$ et a connu une controverse lors de son rachat en 2024. Ice est gratuit, open-source, et couvre 95% des cas d'usage Bartender avec en plus la fonctionnalité Ice Bar pour l'encoche.
+Bartender est payant (tarifs sur [macbartender.com](https://www.macbartender.com/purchase/)) et a connu une controverse lors de son rachat en 2024. Ice est gratuit et open-source, avec en plus l'Ice Bar pour l'encoche, mais il est à l'arrêt depuis 2025. Thaw, son fork, reprend les mêmes bases gratuitement et reste maintenu.
 
 **Ice ralentit-il macOS ?**
 
@@ -245,12 +284,8 @@ Non. Ice est développé en Swift natif, très léger. Aucun impact perceptible 
 
 **Puis-je utiliser Ice avec l'encoche du MacBook Pro ?**
 
-Oui. La fonctionnalité Ice Bar est spécialement conçue pour optimiser l'espace autour de l'encoche. Ni Hidden Bar ni les autres alternatives gratuites ne proposent ça.
+Oui. La fonctionnalité Ice Bar affiche les icônes cachées par l'encoche dans une barre à part. Thaw fait pareil avec la Thaw Bar. Hidden Bar ne propose pas ça.
 
----
+**Thaw remplace-t-il Ice ?**
 
-## Pour aller plus loin
-
-- [AltTab macOS : remplace le ⌘+Tab avec des previews de fenêtres](https://brandonvisca.com/alttab-macos-gestion-fenetres-windows/)
-- [AppCleaner : désinstaller proprement les apps sur Mac](https://brandonvisca.com/appcleaner-mac-alternative-gratuite-cleanmymac/)
-- [Installation Homebrew sur macOS](https://brandonvisca.com/installation-homebrew-macos/)
+Oui. Thaw 2 est un fork d'Ice, gratuit et sous GPL-3.0, maintenu activement. Thaw 2.1 cible macOS 26 Tahoe, Thaw 3 (en bêta) macOS 27. Installation : `brew install --cask thaw`.

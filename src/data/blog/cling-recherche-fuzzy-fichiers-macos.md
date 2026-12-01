@@ -806,6 +806,8 @@ Alors, prêt à chercher tes fichiers comme un ninja ? 🥷
 
 ---
 
+💡 À lire aussi : [Ice macOS et Thaw : l'alternative à Bartender gratuite pour ta barre de menu](/ice-macos-gestionnaire-barre-menu-gratuit-2025/), dans la même veine que cet article.
+
 ## 💡 Ressources utiles
 
 - [Site officiel Cling](https://lowtechguys.com/cling/)
