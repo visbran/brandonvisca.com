@@ -1493,8 +1493,8 @@ Publié: 2025-03-31T15:43:24+02:00
 
 ## Homebrew macOS : Guide d'Installation Complet (2026)
 URL: https://brandonvisca.com/installation-homebrew-macos/
-Description: Comment installer Homebrew macOS en 1 commande. Prérequis, installation, commandes essentielles, apps incontournables et dépannage.
-Tags: macos, developpement, homebrew, terminal, debutant, guide
+Description: Installer Homebrew sur macOS en 1 commande et le mettre à jour en ligne de commande (brew update, brew upgrade). Commandes essentielles et dépannage.
+Tags: macos, developpement, homebrew, terminal, guide, debutant
 Publié: 2025-03-31 15:28:09+02:00
 
 ## iTerm2 macOS 2026 : guide complet (install, config, thèmes)
