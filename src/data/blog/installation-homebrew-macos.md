@@ -2,7 +2,7 @@
 title: "Homebrew macOS : Guide d'Installation Complet (2026)"
 description: Installer Homebrew sur macOS en 1 commande et le mettre à jour en ligne de commande (brew update, brew upgrade). Commandes essentielles et dépannage.
 pubDatetime: 2025-03-31 15:28:09+02:00
-modDatetime: "2026-12-01T00:00:00+01:00"
+modDatetime: "2026-12-01T18:00:00+01:00"
 author: Brandon Visca
 tags:
   - macos
@@ -126,11 +126,13 @@ Homebrew en place, voici ce qui mérite d'être là dès le départ. Sur mes mac
 brew install --cask iterm2
 ```
 
-**[ICE](/ice-macos-gestionnaire-barre-menu-gratuit-2025/)**, pour gérer la barre de menu (alternative gratuite à Bartender) :
+**[Thaw](/ice-macos-gestionnaire-barre-menu-gratuit-2025/)**, pour gérer la barre de menu (alternative gratuite à Bartender). C'est le fork d'Ice, qui n'est plus maintenu :
 
 ```bash
-brew install --cask jordanbaird-ice
+brew install --cask thaw
 ```
+
+Le cask `thaw` demande macOS 26 Tahoe ou plus récent. Sur Sonoma ou Sequoia, Ice fait toujours le job : `brew install --cask jordanbaird-ice`.
 
 **[AppCleaner](/appcleaner-mac-alternative-gratuite-cleanmymac/)**, pour désinstaller proprement tes apps sans laisser de fichiers fantômes :
 
@@ -178,8 +180,6 @@ brew upgrade <nom-paquet>
 ```
 
 Si quelque chose ne marche pas, c'est souvent un PATH mal configuré ou un conflit avec un outil installé manuellement avant Homebrew.
-
-💡 À lire aussi : [Compresser images Mac en WebP : méthode qui économise 70% d'espace](/reduire-taille-images-mac-webp/), dans la même veine que cet article.
 
 ## Conclusion
 

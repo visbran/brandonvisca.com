@@ -536,6 +536,8 @@ Avec ça, tu tournes fluide même avec 5-10 sites actifs.
 
 ---
 
+💡 À lire aussi : [Homebrew macOS : Guide d'Installation Complet (2026)](/installation-homebrew-macos/), dans la même veine que cet article.
+
 ## Conclusion : LocalWP, c'est le début du voyage
 
 LocalWP, c'est **l'outil parfait** pour arrêter de développer en mode cowboy et adopter un workflow propre :
