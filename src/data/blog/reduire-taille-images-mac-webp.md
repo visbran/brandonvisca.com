@@ -2,7 +2,7 @@
 title: "Compresser images Mac en WebP : méthode qui économise 70% d'espace"
 description: "Compresser images Mac en WebP avec cwebp et Automator. Méthode gratuite, clic droit dans le Finder, gain 50 à 80% de taille. Tuto étape par étape."
 pubDatetime: "2025-06-12T20:41:20+02:00"
-modDatetime: "2026-04-15T00:00:00+01:00"
+modDatetime: "2026-12-01T00:00:00+01:00"
 author: Brandon Visca
 tags:
   - macos
@@ -60,6 +60,12 @@ La réalité : 90% de tes images sont **sur-dimensionnées** pour leur usage ré
 
 > 💡 **Impact réel :** Sur un site de 50 images, tu passes de 120 Mo à 35 Mo. Tes visiteurs te remercieront.
 
+## Comment réduire le poids d'une photo sur Mac ?
+
+Ouvre la photo dans Aperçu, va dans **Outils > Ajuster la taille**, coche « Échantillonner l'image à nouveau » puis baisse la largeur, la hauteur ou la résolution : le nouveau poids s'affiche en bas de la fenêtre. Autre option, **Fichier > Exporter** pour l'enregistrer dans un autre format, avec les options de réduction proposées sous le menu Format.
+
+Ça marche aussi sur plusieurs photos d'un coup : ouvre-les dans la même fenêtre, sélectionne-les dans la barre latérale, puis Outils > Ajuster la taille. Le souci, c'est que pour gagner gros, Aperçu te fait surtout sacrifier des pixels. Pour diviser le poids sans toucher à la définition, passe au WebP avec la méthode ci-dessous.
+
 ---
 
 ## Compresser images Mac en WebP : la méthode automatique
@@ -78,7 +84,7 @@ Voici ce qu'on va construire :
 
 ### Prérequis : Homebrew
 
-Si tu n'as pas encore Homebrew sur ton Mac, commence par 👉 **[ce guide complet d'installation d'Homebrew sur macOS](https://brandonvisca.com/installation-homebrew-macos/)**.
+Si tu n'as pas encore Homebrew sur ton Mac, commence par 👉 **[ce guide complet d'installation d'Homebrew sur macOS](/installation-homebrew-macos/)**.
 
 ### Installation
 
@@ -224,13 +230,11 @@ Dans mon workflow, j'applique ce script sur toutes les captures d'écran avant d
 
 💡 À lire aussi : [Pearcleaner macOS : le désinstalleur open source qui chasse les fichiers orphelins](/pearcleaner-macos-desinstalleur-open-source/), dans la même veine que cet article.
 
-💡 À lire aussi : [Homebrew macOS : Guide d'Installation Complet (2026)](/installation-homebrew-macos/), dans la même veine que cet article.
-
 ## Pour aller plus loin
 
-- [Installer Homebrew sur macOS](https://brandonvisca.com/installation-homebrew-macos/), prérequis de ce tuto
+- [Installer Homebrew sur macOS](/installation-homebrew-macos/), prérequis de ce tuto
 - [Documentation officielle cwebp](https://developers.google.com/speed/webp/docs/cwebp), toutes les options de compression
-- [Raycast : outil de productivité ultime sur macOS](https://brandonvisca.com/raycast-macos-outil-productivite-ultime/), pour aller encore plus loin dans l'automatisation
+- [Raycast : outil de productivité ultime sur macOS](/raycast-macos-outil-productivite-ultime/), pour aller encore plus loin dans l'automatisation
 
 💡 À lire aussi : [Keka macOS : compresseur avancé gratuit (7z, split, chiffrement AES)](/keka-macos-compresseur-avance/), dans la même veine que cet article.
 
