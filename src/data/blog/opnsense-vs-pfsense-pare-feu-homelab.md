@@ -2,7 +2,7 @@
 title: "OPNsense vs pfSense : quel pare-feu pour ton homelab en 2026"
 description: "OPNsense vs pfSense : comparatif complet pour choisir ton pare-feu homelab en 2026, matériel, licences, VPN et facilité de configuration."
 pubDatetime: "2026-11-02T11:02:11+01:00"
-modDatetime: "2026-11-01T08:00:00.000Z"
+modDatetime: "2026-12-01T09:00:00.000Z"
 author: Brandon
 tags:
   - reseau
@@ -34,6 +34,10 @@ Les deux projets sortent du même arbre généalogique : m0n0wall, abandonné en
 Si tu montes un homelab en 2026 et que tu veux remplacer la box de ton FAI par un vrai pare-feu, voici ce que j'ai retenu des deux côtés, sans parti pris de fanboy.
 
 ## Table des matières
+
+## C'est quoi pfSense et comment l'utiliser dans un homelab ?
+
+pfSense, c'est une distribution FreeBSD transformée en pare-feu et routeur, éditée par Netgate et entièrement pilotée depuis une interface web. Dans un homelab, tu l'installes sur un mini PC à deux ports réseau (ou dans une VM) entre ta box et ton LAN, et c'est lui qui filtre le trafic, découpe tes VLAN et monte tes VPN.
 
 ## Installation et configuration matérielle
 

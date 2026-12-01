@@ -104,6 +104,8 @@ Le troisième piège, c'est le mode de secours. OpenWrt dispose d'un mode failsa
 
 ✅ Liste de contrôle avant flash : sauvegarde de la config, image téléchargée depuis le sélecteur pour ta version, vérification des noms d'interfaces, accès de secours prêt. Quatre points, deux minutes, et tu évites la plupart des mauvaises surprises.
 
+💡 À lire aussi : [OPNsense vs pfSense : quel pare-feu pour ton homelab en 2026](/opnsense-vs-pfsense-pare-feu-homelab/), dans la même veine que cet article.
+
 ## Conclusion
 
 OpenWrt n'est pas un remplaçant universel de pfSense, et il n'a pas vocation à l'être. C'est un firmware libre qui transforme un routeur ou un mini PC en outil réseau souple, avec une prise en charge matérielle large et un écosystème de paquets qui grandit à chaque version.

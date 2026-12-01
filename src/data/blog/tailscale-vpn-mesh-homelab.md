@@ -253,6 +253,8 @@ Tailscale n'est pas parfait. Voici les points de friction :
 
 💡 À lire aussi : [Iperf3 : mesurer le débit réel de ton réseau homelab](/iperf3-tester-debit-reseau-homelab/), dans la même veine que cet article.
 
+💡 À lire aussi : [OPNsense vs pfSense : quel pare-feu pour ton homelab en 2026](/opnsense-vs-pfsense-pare-feu-homelab/), dans la même veine que cet article.
+
 ## Conclusion
 
 **Tailscale VPN** est l'outil que j'installe systématiquement sur chaque nouvel appareil de mon homelab. Il remplace avantageusement les configurations WireGuard manuelles pour l'accès distant, il évite d'ouvrir des ports sur ma box, et il me permet d'administrer mes machines depuis n'importe où comme si j'étais sur le même switch.
