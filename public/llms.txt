@@ -1359,7 +1359,7 @@ Description: Installez SnipeIT sur Ubuntu 22.04/24.04 : guide LAMP, MySQL, Git e
 Tags: linux, sysadmin, snipeit, guide, debutant
 Publié: 2025-10-03T12:38:51+02:00
 
-## SnipeIT vs GLPI : mon comparatif après 3 ans sur les deux outils
+## Snipe-IT vs GLPI : mon comparatif après 3 ans sur les deux outils
 URL: https://brandonvisca.com/snipeit-vs-glpi-comparatif-itsm-inventaire-it/
 Description: SnipeIT vs GLPI 2026 : mon retour d'expérience sur 3 ans. Quel outil ITSM choisir pour ton inventaire IT ? Tableau comparatif inclus.
 Tags: sysadmin, snipeit, intermediaire
