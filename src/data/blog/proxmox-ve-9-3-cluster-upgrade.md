@@ -40,7 +40,7 @@ Mon cluster s'appelle homelab : deux nœuds et un QDevice sur Raspberry Pi 3B+, 
 
 Le nœud principal, `pve-p720`, est une ThinkStation P720 (Xeon, 64 Go de RAM, ZFS RAIDZ1 sur `vm-pool`). Onze invités allumés : le conteneur des agents qui pilote mes mises à jour, le DNS primaire sous [Technitium](/technitium-dns-server/), Caddy, WireGuard, Home Assistant, un worker k3s, la VM média et quelques annexes. Un douzième, un bac à sable Docker, reste arrêté (`onboot=0`). Le nœud tournait à 40,66 Gio utilisés sur 62,54, soit 65 %.
 
-Le secondaire, `pve`, est un ThinkCentre M720Q de 6 cœurs. Sept invités : le contrôleur UniFi, un subnet router, Tianji, le DNS secondaire, la VM média avec passthrough de l'iGPU Intel, et deux VM k3s. Tous en `onboot=1`. Lui était à 29,5 Go sur 33,4, soit 88 % de la RAM.
+Le secondaire, `pve`, est un ThinkCentre M720Q de 6 cœurs. Sept invités : le contrôleur UniFi, un subnet router, Tianji, le DNS secondaire, la VM média avec passthrough de l'iGPU Intel, et deux VM k3s. Tous en `onboot=1`. Lui tournait à 27,5 Gio utilisés sur 31,1 visibles (32 Go physiques), soit 88 %.
 
 Les deux étaient en `pve-manager` 9.2.24, noyau `7.0.14-26-pve`.
 

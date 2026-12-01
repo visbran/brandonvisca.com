@@ -266,6 +266,8 @@ Si tu es sur un NAS Synology ou un routeur OpenWrt, snmpd est souvent préinstal
 
 💡 À lire aussi : [ntopng Docker : voir qui consomme ta bande passante](/ntopng-docker-analyse-trafic-reseau/), dans la même veine que cet article.
 
+💡 À lire aussi : [Proxmox VE 9.3 : migrer un cluster à deux nœuds](/proxmox-ve-9-3-cluster-upgrade/), dans la même veine que cet article.
+
 ## Conclusion
 
 SNMPd en Docker, c'est la solution la plus rapide pour rendre une machine Linux monitorable sans l'alourdir. Un fichier Compose, un `snmpd.conf` de 10 lignes, et tu peux brancher n'importe quel outil de supervision dessus. Que tu sois sur Zabbix, LibreNMS ou un simple script Python, le protocole est universel.
