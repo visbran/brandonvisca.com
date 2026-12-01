@@ -217,6 +217,8 @@ Lance `sudo swapon --show` : si la commande retourne une ligne avec ton fichier 
 
 💡 À lire aussi : [Hyprland configuration : bureau tiling Wayland sous Linux, étape par étape](/hyprland-configuration-tiling-wayland-linux/), dans la même veine que cet article.
 
+💡 À lire aussi : [Snipe-IT vs GLPI : mon comparatif après 3 ans sur les deux outils](/snipeit-vs-glpi-comparatif-itsm-inventaire-it/), dans la même veine que cet article.
+
 ## Pour aller plus loin
 
 - [Sécuriser son serveur Linux : les bases](https://brandonvisca.com/securite-de-votre-serveur-linux/)

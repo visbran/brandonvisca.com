@@ -215,6 +215,8 @@ Pas de bouton magique. Il faut exporter tes données GLPI en CSV, mapper les cha
 **L'image Docker communautaire est-elle fiable pour la production ?**
 Elle n'est pas publiée par Combodo, donc vérifie la cadence de mise à jour du mainteneur (le dépôt [Super-Visions/docker-itop](https://github.com/Super-Visions/docker-itop) sur GitHub), fige un tag de version précis plutôt que `latest`, et garde des sauvegardes régulières de tes volumes avant toute mise à jour.
 
+💡 À lire aussi : [Snipe-IT vs GLPI : mon comparatif après 3 ans sur les deux outils](/snipeit-vs-glpi-comparatif-itsm-inventaire-it/), dans la même veine que cet article.
+
 ## Conclusion
 
 Tu as maintenant un iTop Docker complet : CMDB, helpdesk ITIL, cron pour les tâches planifiées, et de quoi comparer sérieusement avec GLPI avant de t'engager pour de bon. La vraie question c'est rarement « quel outil est objectivement le meilleur », mais plutôt lequel colle le mieux à tes processus actuels. Si ta CMDB doit représenter des dépendances compliquées entre applications, contrats et infrastructure, iTop vaut le détour. Si tu veux juste un helpdesk qui marche vite sans trop réfléchir, GLPI reste solide.

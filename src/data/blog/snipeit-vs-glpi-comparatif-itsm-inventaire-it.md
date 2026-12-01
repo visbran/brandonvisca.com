@@ -1,8 +1,8 @@
 ---
-title: "SnipeIT vs GLPI : mon comparatif après 3 ans sur les deux outils"
+title: "Snipe-IT vs GLPI : mon comparatif après 3 ans sur les deux outils"
 description: "SnipeIT vs GLPI 2026 : mon retour d'expérience sur 3 ans. Quel outil ITSM choisir pour ton inventaire IT ? Tableau comparatif inclus."
 pubDatetime: "2025-10-03T12:14:07+02:00"
-modDatetime: 2026-04-15 00:00:00+01:00
+modDatetime: "2026-12-01T00:00:00+01:00"
 author: Brandon Visca
 tags:
   - sysadmin
@@ -49,7 +49,7 @@ Spoiler alert : si tu cherches juste à **gérer ton inventaire IT efficacement*
 
 **Le problème ?** Exactement ce qui fait sa force : il fait trop de choses. Si tu veux juste gérer ton inventaire, tu vas te retrouver avec 80% de fonctionnalités dont tu n’as pas besoin.
 
-Une fois GLPI installé, tu vas devoir déployer des agents sur chaque poste pour peupler l'inventaire automatiquement. Pour aller plus loin, j'ai publié un tutoriel étape par étape pour [installer GLPI avec Docker](https://brandonvisca.com/glpi-docker-itsm-auto-heberge/).
+Une fois GLPI installé, tu vas devoir déployer des agents sur chaque poste pour peupler l'inventaire automatiquement. Pour aller plus loin, j'ai publié un tutoriel étape par étape pour [installer GLPI avec Docker](/glpi-docker-itsm-auto-heberge/).
 
 ### SnipeIT : le spécialiste américain
 
@@ -99,7 +99,7 @@ SnipeIT, c’est l’installation zen. Tu clones le repo Git, tu configures Lara
 
 **Difficulté :** 🟡🟡 (Niveau débutant-intermédiaire)
 
-Si tu as suivi mon guide sur [la sécurisation de ton serveur Linux](https://brandonvisca.com/securite-de-votre-serveur-linux/), tu as déjà 80% du travail de fait.
+Si tu as suivi mon guide sur [la sécurisation de ton serveur Linux](/securite-de-votre-serveur-linux/), tu as déjà 80% du travail de fait.
 
 **Verdict Round 1 :** SnipeIT gagne haut la main. Installation plus simple, moins de dépendances, moins de prise de tête.
 
@@ -219,7 +219,7 @@ SnipeIT reste sur son domaine : l’asset management. Mais il le fait avec des f
 - **Multi-sites** : gestion de plusieurs localisations
 - **Import/Export** : CSV, Excel pour migrations faciles
 - **Deux-factor authentication** : sécurité renforcée
-- **LDAP/SAML** : intégration AD (j’en parle dans mon [guide Active Directory Ubuntu](https://brandonvisca.com/connecter-les-systemes-ubuntu-a-active-directory-en-utilisant-sssd/))
+- **LDAP/SAML** : intégration AD (j’en parle dans mon [guide Active Directory Ubuntu](/connecter-les-systemes-ubuntu-a-active-directory-en-utilisant-sssd/))
 
 **Verdict Round 4 :** GLPI gagne si tu veux une suite complète. SnipeIT gagne si tu veux un outil qui s’intègre bien avec ton écosystème existant (Slack, Zabbix, ton helpdesk actuel…).
 
@@ -344,7 +344,7 @@ Mon pick pour **90% des cas** ? **SnipeIT**. Plus simple, plus rapide, plus agr�
 
 Tu es convaincu par SnipeIT ? Dans le prochain article de cette série, je te montre comment l’installer proprement sur Ubuntu sans casser ton serveur. Installation native via Git pour faciliter les mises à jour, configuration optimale, bonnes pratiques de sécurité… tout y passe.
 
-En attendant, si tu veux préparer ton serveur, fais un tour sur mon guide [installation d’Oh My Zsh avec Powerlevel10k](https://brandonvisca.com/installation-oh-my-zsh-powerlevel10k-guide-complet/). Parce qu’un bon admin, ça commence par un terminal qui envoie du lourd.
+En attendant, si tu veux préparer ton serveur, fais un tour sur mon guide [installation d’Oh My Zsh avec Powerlevel10k](/installation-oh-my-zsh-powerlevel10k-guide-complet/). Parce qu’un bon admin, ça commence par un terminal qui envoie du lourd.
 
 ## Pour aller plus loin
 
