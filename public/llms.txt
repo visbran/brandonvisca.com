@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-11-30
-# Total articles : 264
+# Dernière mise à jour : 2026-12-01
+# Total articles : 265
+
+## Proxmox VE 9.3 : migrer un cluster à deux nœuds
+URL: https://brandonvisca.com/proxmox-ve-9-3-cluster-upgrade/
+Description: Passer les deux nœuds de mon cluster homelab en Proxmox VE 9.3 : sauvegardes vérifiées, simulations apt, unité systemd et Vault scellé au retour.
+Tags: homelab, sysadmin, sauvegarde, monitoring, intermediaire
+Publié: 2026-12-01T13:02:10+01:00
 
 ## ntopng Docker : voir qui consomme ta bande passante
 URL: https://brandonvisca.com/ntopng-docker-analyse-trafic-reseau/
