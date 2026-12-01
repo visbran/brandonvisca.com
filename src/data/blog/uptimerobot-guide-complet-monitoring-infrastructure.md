@@ -443,6 +443,8 @@ UptimeRobot règle ça en 5 minutes. 50 moniteurs gratuits, alertes Discord/Slac
 
 [Configure ton premier monitor maintenant](https://uptimerobot.com/?red=brando5751b9). Dans 5 minutes, ton infra est surveillée.
 
+💡 À lire aussi : [Proxmox VE 9.3 : migrer un cluster à deux nœuds](/proxmox-ve-9-3-cluster-upgrade/), dans la même veine que cet article.
+
 ## Pour aller plus loin
 
 - [Sécuriser ton serveur Linux, SSH, firewall, fail2ban](/securite-de-votre-serveur-linux/)

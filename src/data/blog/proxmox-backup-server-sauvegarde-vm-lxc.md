@@ -170,6 +170,8 @@ PBS n'est pas magique sur tous les plans :
 
 💡 À lire aussi : [Kopia Docker : sauvegardes chiffrées et dédupliquées avec interface web](/kopia-docker-sauvegarde-chiffree/), dans la même veine que cet article.
 
+💡 À lire aussi : [Proxmox VE 9.3 : migrer un cluster à deux nœuds](/proxmox-ve-9-3-cluster-upgrade/), dans la même veine que cet article.
+
 ## Conclusion
 
 Proxmox Backup Server transforme la sauvegarde de ton cluster d'une tâche redoutée en une routine presque invisible. La déduplication fait fondre l'espace disque utilisé, le chiffrement client-side rassure même sur une cible distante, et le File Restore évite de restaurer une VM complète pour un fichier oublié. Si ton homelab Proxmox VE tourne encore avec des dumps bruts sur un NFS, c'est probablement le prochain morceau d'infra à migrer. L'installation prend moins de temps que la lecture de cet article, et la tranquillité d'esprit qui suit vaut largement l'effort.
