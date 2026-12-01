@@ -50,7 +50,7 @@ J'avais fait faire une étude de compatibilité avant de commencer. Verdict : co
 
 Deux de ces points ont décidé de la méthode.
 
-Le premier, c'est la copie indépendante. Le stockage de sauvegarde partagé, `backup-central`, est un export NFS d'un répertoire du P720 lui-même, sur le même pool ZFS que les disques des VM. Une panne de ce pool emporte les images et les sauvegardes. Le NAS est la seule copie qui quitte la machine. Contrôlé le jour même : montage vivant, volume à 70,1 % avec 607 GiB libres, dernière copie froide terminée en code 0 la veille à 19:39.
+Le premier, c'est la copie indépendante. Le stockage de sauvegarde partagé, `backup-central`, est un export NFS d'un répertoire du P720 lui-même, sur le même pool ZFS que les disques des VM. Une panne de ce pool emporte les images et les sauvegardes. Le NAS est la seule copie qui quitte la machine. Contrôlé le jour même : montage vivant, volume à 70,1 % avec 607 Gio libres, dernière copie froide terminée en code 0 la veille à 19:39.
 
 Le second, c'est la RAM. À 88 % sur `pve`, aucun moyen d'évacuer les invités vers l'autre nœud. Il fallait les arrêter sur place, sur les deux machines.
 
@@ -93,7 +93,7 @@ Deux corrections. J'ai autorisé cette suppression précise, par son nom, toute 
 
 Reboot à 13h05. Le nœud répond au bout de 75 secondes, les sept invités sont `running` après 103 secondes grâce à `onboot`.
 
-Un mot sur la VM média, qui n'avait aucun job de sauvegarde. Je lui avais pris un vzdump à la demande en mode snapshot, compression zstd : 120 G lus, 20,86 Go écrits, `TASK OK` après 4 min 39. C'est son seul filet. La sauvegarde des VM et des conteneurs est un sujet à part, détaillé dans [Proxmox Backup Server](/proxmox-backup-server-sauvegarde-vm-lxc/).
+Un mot sur la VM média, qui n'avait aucun job de sauvegarde. Je lui avais pris un vzdump à la demande en mode snapshot, compression zstd : 120 Gio lus, 20,86 Go écrits, `TASK OK` après 4 min 39. C'est son seul filet. La sauvegarde des VM et des conteneurs est un sujet à part, détaillé dans [Proxmox Backup Server](/proxmox-backup-server-sauvegarde-vm-lxc/).
 
 ## Second nœud : quand l'outil de mise à jour vit sur la cible
 
@@ -135,7 +135,7 @@ Sur `pve-p720` : `pve-manager` 9.3.1, `proxmox-ve` 9.3.0, même noyau. Les onze 
 
 Côté invités, la VM média de `pve` tourne toujours avec `hostpci0: 0000:00:02.0,pcie=1` en machine q35, et `/dev/dri/card0` comme `renderD128` sont visibles dedans. L'hôte a son iGPU `8086:3e92` lié à `vfio-pci`. Proxmox VE 9.3 fait passer `pve-qemu-kvm` de 11.0.3 à 11.1.3, et QEMU écrit au passage `Device ROM size is zero at 0000:00:02.0`, un avertissement bénin en passthrough d'iGPU.
 
-k3s a mis du temps à se remettre. Trente secondes après le boot, le master et le worker-2 étaient encore `NotReady`. À 13h40, les trois nœuds étaient `Ready` en `v1.36.2+k3s1`. Les pods en `Completed` ou `Error` dataient de redémarrages de 4 à 27 jours, sans lien.
+Côté k3s, le cluster a mis du temps à se remettre du reboot de `pve`, le matin. Trente secondes après, le master et le worker-2 étaient encore `NotReady`. À 13h40, les trois nœuds étaient `Ready` en `v1.36.2+k3s1`. Les pods en `Completed` ou `Error` dataient de redémarrages de 4 à 27 jours, sans lien.
 
 Le journal de boot contient quelques erreurs sans suite : `pmxcfs` qui ne joint pas corosync au tout début, `corosync-qdevice` en connect timeout puis rattaché, et `vfio_virqfd` introuvable, ce module ayant été fusionné dans le noyau 7.
 
@@ -172,7 +172,7 @@ Résultat : store `Valid`, 8 ExternalSecrets sur 8 en `SecretSynced`. La procéd
 
 ## Ce que je changerais
 
-1. Faire la simulation apt avant d'arrêter les invités, dès le premier essai de Proxmox VE 9.3. Ça paraît évident après coup, ça ne l'était pas à 12h30.
+1. Faire la simulation apt avant d'arrêter les invités, dès le premier essai de Proxmox VE 9.3. Ça paraît évident après coup, ça ne l'était pas à 12h40.
 2. Tester la syntaxe réelle des commandes risquées, pas seulement des bouchons. C'est ce qui a coûté le deuxième dépôt du P720.
 3. Vérifier où s'exécute un script approuvé avant de le valider. Un garde-fou sur le nom d'hôte ne sert à rien si le script ne tourne jamais sur cet hôte.
 4. Mettre le contrôle Vault et ESO dans la procédure de montée, au lieu de le faire à la main après.
@@ -185,13 +185,13 @@ Résultat : store `Valid`, 8 ExternalSecrets sur 8 en `SecretSynced`. La procéd
 | Deuxième essai | 12h51, 146 paquets, 9 min 25 | 14h25, arrêté au vzdump, rien touché |
 | Troisième essai | non | 14h45, fin du script à 16h29:43 |
 | Rebond | nœud joignable en 75 s, 7/7 invités en 103 s | 11/11 invités `running` |
-| Sans agents ni approbation | environ 16 min de coupure | environ 25 min |
+| Coupure | environ 16 min d'invités arrêtés | environ 25 min sans agents ni approbation |
 
 Le premier essai raté de Proxmox VE 9.3 sur `pve` a coûté trois minutes et m'a obligé à regarder ce que la 9.3 supprimait au lieu de le découvrir plus tard. Les deux dépôts ratés du P720 ont coûté du temps, pas une panne.
 
 ## Ce qui reste ouvert
 
-- Le transcodage QSV dans la VM média. Le GPU est visible, mais la vérification par l'agent invité QEMU a expiré au post-check de 13h40. Tant que ce n'est pas testé, je ne considère pas le passthrough comme validé.
+- Le transcodage QSV dans la VM média. Le GPU est visible, mais la vérification par l'agent invité QEMU a expiré au post-check de 13h40, et une première lecture n'a déclenché aucun transcodage. Tant que ce n'est pas prouvé, je ne considère pas le passthrough comme validé.
 - Une vraie sauvegarde pour les trois invités du P720 qui n'en ont toujours pas.
 - Un unseal automatique pour Vault, la seule vraie parade aux redémarrages.
 - Le port 19999 de Netdata, ouvert sur toutes les interfaces.

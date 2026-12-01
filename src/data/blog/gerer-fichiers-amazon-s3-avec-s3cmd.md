@@ -275,6 +275,8 @@ S3cmd fait le boulot sans fioriture : upload, sync, backup automatisé, chiffrem
 
 💡 À lire aussi : [Zammad Docker : helpdesk multi-canal auto-hébergé](/zammad-docker-helpdesk-multicanal/), dans la même veine que cet article.
 
+💡 À lire aussi : [Proxmox VE 9.3 : migrer un cluster à deux nœuds](/proxmox-ve-9-3-cluster-upgrade/), dans la même veine que cet article.
+
 ## Pour aller plus loin
 
 - [Sécuriser son serveur Linux](https://brandonvisca.com/securite-de-votre-serveur-linux/)
