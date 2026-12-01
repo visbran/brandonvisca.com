@@ -306,6 +306,8 @@ Assure-toi que nftables est chargé et que iptables n'est pas actif en parallèl
 
 6. **Combine les outils** : nftables pour le pare-feu réseau, [Fail2Ban pour l'analyse de logs](/fail2ban-docker-securite-serveur/), et un [hardening système de base](/hardening-linux-10-commandes/) pour les couches basses.
 
+💡 À lire aussi : [Chrony Docker : serveur NTP précis pour ton homelab](/chrony-docker-serveur-ntp-homelab/), dans la même veine que cet article.
+
 ## Conclusion : nftables docker, le futur du pare-feu Linux
 
 nftables n'est pas qu'un remplacement d'iptables. C'est une opportunité de reprendre le contrôle total du réseau de tes conteneurs. Oui, ça demande un peu plus de travail initial qu'UFW. Oui, il faut comprendre comment Docker manipule le réseau sous le capot. Mais le résultat est un pare-feu lisible, performant et entièrement maîtrisé.

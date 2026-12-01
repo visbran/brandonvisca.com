@@ -416,6 +416,8 @@ Assure-toi que le conteneur cAdvisor est en `privileged: true` et que le socket 
 
 Ajoute `--storage.tsdb.retention.time=30d` ou moins dans la commande Prometheus. Par défaut, il garde tout.
 
+💡 À lire aussi : [Chrony Docker : serveur NTP précis pour ton homelab](/chrony-docker-serveur-ntp-homelab/), dans la même veine que cet article.
+
 ## Conclusion
 
 Prometheus + Grafana, c'est pas juste une stack de monitoring. C'est l'occasion de comprendre comment fonctionne l'observabilité moderne, sans passer par une carte bleue. Pour 0€, tu as un outil utilisé par les géants du web, qui scrape tout ce qui bouge, et qui te fait des dashboards dont tes collègues vont baver.

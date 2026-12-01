@@ -2,14 +2,13 @@
 title: "Chrony Docker : serveur NTP précis pour ton homelab"
 description: Déploie un serveur NTP précis avec Chrony sous Docker. Synchronisation temps Linux, config complète et comparatif chrony vs ntpd vs timesyncd.
 pubDatetime: "2026-06-24T08:00:00.000Z"
-modDatetime: "2026-06-24T08:00:00.000Z"
+modDatetime: "2026-12-01T09:00:00.000Z"
 author: Brandon Visca
 tags:
   - linux
   - docker
   - ntp
   - intermediaire
-  - reseau
 featured: false
 draft: false
 focusKeyword: chrony docker
@@ -20,7 +19,6 @@ faqs:
     answer: "Non. Chrony est extrêmement léger : environ 2 à 5 Mo de RAM, CPU quasi nul en temps normal, et zéro stockage disque significatif. C'est l'un des services Docker les plus économes que tu puisses faire tourner."
   - question: "Dois-je ouvrir un port sur mon pare-feu pour le serveur NTP ?"
     answer: "Oui, si tu veux que tes appareils locaux ou externes se synchronisent avec ton serveur. Le port UDP 123 est le standard NTP. Si tu ne veux synchroniser que l'hôte Docker lui-même, le port n'a pas besoin d'être exposé publiquement."
-ogImage: ""
 ---
 > 💡 **TL;DR**
 > - Un serveur NTP local élimine les décalages d'horloge entre tes machines et tes logs
@@ -29,6 +27,10 @@ ogImage: ""
 > - Cet article donne la config complète, les explications sur la synchro temps, et un tableau comparatif
 
 ## Table des matières
+
+## C'est quoi un serveur NTP dans un homelab ?
+
+Un serveur NTP, c'est une machine qui distribue l'heure exacte aux autres via le protocole NTP, sur le port UDP 123. Dans un homelab, c'est un service local (ici Chrony en conteneur) qui se cale sur des sources publiques comme pool.ntp.org, puis sert l'heure à tes serveurs, ton NAS et ton routeur pour que leurs logs collent à la seconde près.
 
 ## Pourquoi un serveur NTP dans ton homelab ?
 
