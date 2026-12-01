@@ -38,9 +38,9 @@ Deux problèmes différents pour une seule opération, et Proxmox n'a gêné ni 
 
 Mon cluster s'appelle homelab : deux nœuds et un QDevice sur Raspberry Pi 3B+, donc trois votes pour le quorum.
 
-Le nœud principal, `pve-p720`, est une ThinkStation P720 (Xeon, 64 Go de RAM, ZFS RAIDZ1 sur `vm-pool`). Onze invités allumés : le conteneur des agents qui pilote mes mises à jour, le DNS primaire sous [Technitium](/technitium-dns-server/), Caddy, WireGuard, Home Assistant, un worker k3s, la VM IPTV et quelques annexes. Un douzième, un bac à sable Docker, reste arrêté (`onboot=0`). Le nœud tournait à 40,66 Gio utilisés sur 62,54, soit 65 %.
+Le nœud principal, `pve-p720`, est une ThinkStation P720 (Xeon, 64 Go de RAM, ZFS RAIDZ1 sur `vm-pool`). Onze invités allumés : le conteneur des agents qui pilote mes mises à jour, le DNS primaire sous [Technitium](/technitium-dns-server/), Caddy, WireGuard, Home Assistant, un worker k3s, la VM média et quelques annexes. Un douzième, un bac à sable Docker, reste arrêté (`onboot=0`). Le nœud tournait à 40,66 Gio utilisés sur 62,54, soit 65 %.
 
-Le secondaire, `pve`, est un ThinkCentre M720Q de 6 cœurs. Sept invités : le contrôleur UniFi, un subnet router, Tianji, le DNS secondaire, la VM IPTV avec passthrough de l'iGPU Intel, et deux VM k3s. Tous en `onboot=1`. Lui était à 29,5 Go sur 33,4, soit 88 % de la RAM.
+Le secondaire, `pve`, est un ThinkCentre M720Q de 6 cœurs. Sept invités : le contrôleur UniFi, un subnet router, Tianji, le DNS secondaire, la VM média avec passthrough de l'iGPU Intel, et deux VM k3s. Tous en `onboot=1`. Lui était à 29,5 Go sur 33,4, soit 88 % de la RAM.
 
 Les deux étaient en `pve-manager` 9.2.24, noyau `7.0.14-26-pve`.
 
@@ -93,7 +93,7 @@ Deux corrections. J'ai autorisé cette suppression précise, par son nom, toute 
 
 Reboot à 13h05. Le nœud répond au bout de 75 secondes, les sept invités sont `running` après 103 secondes grâce à `onboot`.
 
-Un mot sur la VM IPTV, qui n'avait aucun job de sauvegarde. Je lui avais pris un vzdump à la demande en mode snapshot, compression zstd : 120 G lus, 20,86 Go écrits, `TASK OK` après 4 min 39. C'est son seul filet. La sauvegarde des VM et des conteneurs est un sujet à part, détaillé dans [Proxmox Backup Server](/proxmox-backup-server-sauvegarde-vm-lxc/).
+Un mot sur la VM média, qui n'avait aucun job de sauvegarde. Je lui avais pris un vzdump à la demande en mode snapshot, compression zstd : 120 G lus, 20,86 Go écrits, `TASK OK` après 4 min 39. C'est son seul filet. La sauvegarde des VM et des conteneurs est un sujet à part, détaillé dans [Proxmox Backup Server](/proxmox-backup-server-sauvegarde-vm-lxc/).
 
 ## Second nœud : quand l'outil de mise à jour vit sur la cible
 
@@ -133,7 +133,7 @@ Pour le quorum, `pvecm status` affiche `Expected votes: 3`, `Total votes: 3` et 
 
 Sur `pve-p720` : `pve-manager` 9.3.1, `proxmox-ve` 9.3.0, même noyau. Les onze invités prévus sont `running`, le bac à sable reste arrêté, les deux pools ZFS sont `ONLINE`, `dpkg --audit` est vide. Le conteneur des agents a gardé ses options (`fuse=1,mount=nfs;cifs,nesting=1`), et sa file d'approbation est active. À 16h35, les deux DNS répondaient, en local comme vers l'extérieur, et les sites en 200.
 
-Côté invités, la VM IPTV de `pve` tourne toujours avec `hostpci0: 0000:00:02.0,pcie=1` en machine q35, et `/dev/dri/card0` comme `renderD128` sont visibles dedans. L'hôte a son iGPU `8086:3e92` lié à `vfio-pci`. Proxmox VE 9.3 fait passer `pve-qemu-kvm` de 11.0.3 à 11.1.3, et QEMU écrit au passage `Device ROM size is zero at 0000:00:02.0`, un avertissement bénin en passthrough d'iGPU.
+Côté invités, la VM média de `pve` tourne toujours avec `hostpci0: 0000:00:02.0,pcie=1` en machine q35, et `/dev/dri/card0` comme `renderD128` sont visibles dedans. L'hôte a son iGPU `8086:3e92` lié à `vfio-pci`. Proxmox VE 9.3 fait passer `pve-qemu-kvm` de 11.0.3 à 11.1.3, et QEMU écrit au passage `Device ROM size is zero at 0000:00:02.0`, un avertissement bénin en passthrough d'iGPU.
 
 k3s a mis du temps à se remettre. Trente secondes après le boot, le master et le worker-2 étaient encore `NotReady`. À 13h40, les trois nœuds étaient `Ready` en `v1.36.2+k3s1`. Les pods en `Completed` ou `Error` dataient de redémarrages de 4 à 27 jours, sans lien.
 
@@ -191,7 +191,7 @@ Le premier essai raté de Proxmox VE 9.3 sur `pve` a coûté trois minutes et m'
 
 ## Ce qui reste ouvert
 
-- Le transcodage QSV dans la VM IPTV. Le GPU est visible, mais la vérification par l'agent invité QEMU a expiré au post-check de 13h40. Tant que ce n'est pas testé, je ne considère pas le passthrough comme validé.
+- Le transcodage QSV dans la VM média. Le GPU est visible, mais la vérification par l'agent invité QEMU a expiré au post-check de 13h40. Tant que ce n'est pas testé, je ne considère pas le passthrough comme validé.
 - Une vraie sauvegarde pour les trois invités du P720 qui n'en ont toujours pas.
 - Un unseal automatique pour Vault, la seule vraie parade aux redémarrages.
 - Le port 19999 de Netdata, ouvert sur toutes les interfaces.

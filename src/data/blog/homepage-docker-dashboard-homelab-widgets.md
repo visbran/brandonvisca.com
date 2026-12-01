@@ -151,6 +151,8 @@ Homepage Docker n'est pas magique. Quelques points à garder en tête avant de t
 - **Widgets qui dépendent d'API tierces** : si un service change son API (ça arrive), le widget correspondant peut casser jusqu'à une mise à jour de Homepage Docker. Rien de dramatique, mais surveille les releases si tu dépends de widgets critiques.
 - **Le socket Docker monté en lecture seule reste un socket Docker** : même en `:ro`, l'exposer dans un conteneur élargit la surface d'attaque théorique. Pèse le pour et le contre si ton homelab est exposé.
 
+💡 À lire aussi : [Proxmox VE 9.3 : migrer un cluster à deux nœuds](/proxmox-ve-9-3-cluster-upgrade/), dans la même veine que cet article.
+
 ## Conclusion
 
 Homepage Docker coche les cases que je cherche dans un dashboard homelab : léger, configuré en texte versionnable, avec assez de widgets pour remplacer la moitié de mes onglets épinglés. L'installation tient en un `docker-compose.yml` et une poignée de lignes YAML pour le premier service.
