@@ -1377,9 +1377,9 @@ Description: Mon avis sur Omarchy après installation et test : ce que la distro
 Tags: linux, productivite, intermediaire, guide
 Publié: 2025-09-26T12:28:27+02:00
 
-## Ice macOS : remplace Bartender gratuitement et organise ta barre de menu
+## Ice macOS et Thaw : l'alternative à Bartender gratuite pour ta barre de menu
 URL: https://brandonvisca.com/ice-macos-gestionnaire-barre-menu-gratuit-2025/
-Description: Ice macOS remplace Bartender gratuitement. Gère ta barre de menu avec sections, hotkeys et personnalisation visuelle. Guide installation + configuration.
+Description: Ice macOS n'est plus maintenu : Thaw, son fork gratuit, prend le relais. Installation, configuration de ta barre de menu et comparatif avec Bartender.
 Tags: macos, productivite, guide, debutant
 Publié: 2025-09-22T22:25:45+02:00
 
