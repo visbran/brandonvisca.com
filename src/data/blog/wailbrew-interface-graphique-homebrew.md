@@ -419,6 +419,8 @@ Dans mon setup, c'est WailBrew pour la gestion quotidienne des apps et le Termin
 
 Si tu veux aller plus loin côté propreté macOS, jette un œil à [AppCleaner](https://brandonvisca.com/appcleaner-mac-alternative-gratuite-cleanmymac/), il désinstalle proprement les apps en supprimant aussi leurs fichiers de préférences et caches résiduels.
 
+💡 À lire aussi : [Homebrew macOS : Guide d'Installation Complet (2026)](/installation-homebrew-macos/), dans la même veine que cet article.
+
 ## Pour aller plus loin
 
 - [Installer Homebrew sur macOS, Guide complet](https://brandonvisca.com/installation-homebrew-macos/)

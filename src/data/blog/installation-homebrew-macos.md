@@ -1,19 +1,19 @@
 ---
 title: "Homebrew macOS : Guide d'Installation Complet (2026)"
-description: Comment installer Homebrew macOS en 1 commande. Prérequis, installation, commandes essentielles, apps incontournables et dépannage.
+description: Installer Homebrew sur macOS en 1 commande et le mettre à jour en ligne de commande (brew update, brew upgrade). Commandes essentielles et dépannage.
 pubDatetime: 2025-03-31 15:28:09+02:00
-modDatetime: "2026-10-04T00:00:00+02:00"
+modDatetime: "2026-12-01T00:00:00+01:00"
 author: Brandon Visca
 tags:
   - macos
   - developpement
   - homebrew
   - terminal
-  - debutant
   - guide
+  - debutant
 featured: false
 draft: false
-focusKeyword: "homebrew"
+focusKeyword: homebrew
 faqs:
   - question: "Homebrew est-il gratuit ?"
     answer: "Oui, Homebrew est un projet open source entièrement gratuit. Il est officiellement supporté sur macOS 14 (Sonoma) et plus récent, et peut encore fonctionner sur les versions antérieures jusqu'à Catalina, sans support."
@@ -57,7 +57,7 @@ Deux types de packages :
 
 ## Installer Homebrew sur macOS
 
-Ouvre le Terminal (ou [iTerm2](https://brandonvisca.com/iterm2-guide-configuration-macos-2025/) si tu l'as déjà) et colle cette commande :
+Ouvre le Terminal (ou [iTerm2](/iterm2-guide-configuration-macos-2025/) si tu l'as déjà) et colle cette commande :
 
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
@@ -103,23 +103,36 @@ Affiche la version installée. Homebrew se met à jour automatiquement à chaque
 
 > ⚠️ **Attention** : `brew upgrade` met à jour tout ce qui est installé. Sur des projets qui dépendent d'une version précise (Python, Node), préfère `brew upgrade <paquet>` pour cibler uniquement ce que tu veux.
 
+## Comment mettre à jour Homebrew en ligne de commande ?
+
+Lance `brew update` pour récupérer la dernière version de Homebrew et de la liste des formules, puis `brew upgrade` pour mettre à jour tous les paquets installés. Deux commandes, dans cet ordre, c'est tout.
+
+```bash
+brew update
+brew outdated   # optionnel : voir ce qui va bouger
+brew upgrade
+brew cleanup    # optionnel : virer les anciennes versions
+```
+
+Un paquet épinglé avec `brew pin <paquet>` est ignoré par `brew upgrade` : pratique pour bloquer une version de Node ou de Python. Et si tu oublies `brew update`, pas de drame : Homebrew le lance tout seul avant un `brew install` ou un `brew upgrade` quand le dernier passage date un peu (réglable avec `HOMEBREW_AUTO_UPDATE_SECS`).
+
 ## Premières apps à installer
 
 Homebrew en place, voici ce qui mérite d'être là dès le départ. Sur mes machines, ce sont les 5 premiers `brew install` que je lance juste après une install propre de macOS.
 
-**[iTerm2](https://brandonvisca.com/iterm2-guide-configuration-macos-2025/)**, le terminal qui remplace Terminal.app :
+**[iTerm2](/iterm2-guide-configuration-macos-2025/)**, le terminal qui remplace Terminal.app :
 
 ```bash
 brew install --cask iterm2
 ```
 
-**[ICE](https://brandonvisca.com/ice-macos-gestionnaire-barre-menu-gratuit-2025/)**, pour gérer la barre de menu (alternative gratuite à Bartender) :
+**[ICE](/ice-macos-gestionnaire-barre-menu-gratuit-2025/)**, pour gérer la barre de menu (alternative gratuite à Bartender) :
 
 ```bash
 brew install --cask jordanbaird-ice
 ```
 
-**[AppCleaner](https://brandonvisca.com/appcleaner-mac-alternative-gratuite-cleanmymac/)**, pour désinstaller proprement tes apps sans laisser de fichiers fantômes :
+**[AppCleaner](/appcleaner-mac-alternative-gratuite-cleanmymac/)**, pour désinstaller proprement tes apps sans laisser de fichiers fantômes :
 
 ```bash
 brew install --cask appcleaner
@@ -137,7 +150,7 @@ brew install wget
 brew install git
 ```
 
-> 💡 **Astuce** : Tu préfères une interface graphique pour gérer tes packages ? [WailBrew](https://brandonvisca.com/wailbrew-interface-graphique-homebrew/) est une app open source qui visualise et met à jour tout ça sans toucher au terminal.
+> 💡 **Astuce** : Tu préfères une interface graphique pour gérer tes packages ? [WailBrew](/wailbrew-interface-graphique-homebrew/) est une app open source qui visualise et met à jour tout ça sans toucher au terminal.
 
 ## Dépannage courant
 
