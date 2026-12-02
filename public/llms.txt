@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-01
-# Total articles : 265
+# Dernière mise à jour : 2026-12-02
+# Total articles : 266
+
+## Tinyauth Docker : une authentification légère devant tes services
+URL: https://brandonvisca.com/tinyauth-docker-authentification-legere/
+Description: Tinyauth Docker en pratique : déploie ce forward auth minimaliste avec Traefik, protège tes apps homelab et compare-le à Authentik et Authelia.
+Tags: securite, reverse-proxy, hardening, intermediaire
+Publié: 2026-12-02T11:02:14+01:00
 
 ## Proxmox VE 9.3 : migrer un cluster à deux nœuds
 URL: https://brandonvisca.com/proxmox-ve-9-3-cluster-upgrade/
