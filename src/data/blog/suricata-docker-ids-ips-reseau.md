@@ -123,6 +123,8 @@ La première commande télécharge les règles, la seconde demande à Suricata d
 
 💡 À lire aussi : [2FAuth Docker : tes codes 2FA hors du téléphone](/2fauth-docker-codes-2fa-auto-heberges/), dans la même veine que cet article.
 
+💡 À lire aussi : [Tinyauth Docker : une authentification légère devant tes services](/tinyauth-docker-authentification-legere/), dans la même veine que cet article.
+
 ## Conclusion
 
 Suricata Docker est le moyen le plus simple de voir ce qui se passe sur ton réseau sans rien casser le premier jour. Commence en IDS, lis tes alertes pendant une semaine, règle les faux positifs, et ne bloque qu'ensuite.
