@@ -272,6 +272,8 @@ Oui, et c'est un des gros atouts de l'agent 2. En montant le socket Docker dans 
 **Zabbix ou Prometheus pour un homelab ?**
 Zabbix est plus simple à mettre en route et plus complet pour la supervision système traditionnelle (SNMP, agents natifs). Prometheus brille dans les environnements Kubernetes cloud-native. Pour un homelab classique, Zabbix Docker reste mon premier choix.
 
+💡 À lire aussi : [Gatus Docker : page de statut et health checks en YAML](/gatus-docker-page-statut-health-check/), dans la même veine que cet article.
+
 ## Conclusion
 
 Zabbix sur Docker, c'est la combinaison gagnante pour qui veut un monitoring professionnel sans la complexité d'une installation native. En 10 minutes, tu as un serveur qui surveille ton CPU, ta RAM, tes conteneurs, ta base de données, et qui te prévient par Telegram si quelque chose dérape.

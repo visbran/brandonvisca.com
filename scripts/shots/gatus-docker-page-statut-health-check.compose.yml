@@ -1,0 +1,63 @@
+# Instance jetable pour les captures de l'article Gatus Docker.
+# La config est embarquée ici : le runner ne pousse que ce fichier (pas de volume hôte).
+services:
+  gatus:
+    container_name: gatus
+    image: ghcr.io/twin/gatus:v5.38.0
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    configs:
+      - source: gatus-config
+        target: /config/config.yaml
+    environment:
+      - TZ=Europe/Paris
+    depends_on:
+      - nginx-vitrine
+      - postgres-demo
+
+  nginx-vitrine:
+    container_name: nginx-vitrine
+    image: nginx:1.29-alpine
+
+  postgres-demo:
+    container_name: postgres-demo
+    image: postgres:17-alpine
+    environment:
+      - POSTGRES_PASSWORD=demo-captures-2026
+
+configs:
+  gatus-config:
+    content: |
+      endpoints:
+        - name: site-vitrine
+          group: web
+          url: "http://nginx-vitrine"
+          interval: 10s
+          conditions:
+            - "[STATUS] == 200"
+            - "[RESPONSE_TIME] < 300"
+
+        - name: api-interne
+          group: web
+          url: "http://nginx-vitrine"
+          interval: 10s
+          conditions:
+            - "[STATUS] == 200"
+
+        - name: base-postgres
+          group: donnees
+          url: "tcp://postgres-demo:5432"
+          interval: 10s
+          conditions:
+            - "[CONNECTED] == true"
+
+        - name: resolution-dns
+          group: reseau
+          url: "127.0.0.11"
+          interval: 10s
+          dns:
+            query-name: "nginx-vitrine"
+            query-type: "A"
+          conditions:
+            - "[DNS_RCODE] == NOERROR"

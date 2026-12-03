@@ -1,0 +1,60 @@
+# Instance jetable : voir gatus-docker-page-statut-health-check.compose.yml
+- output: gatus-accueil.png
+  url: http://localhost:8080/
+  width: 1440
+  height: 900
+  wait_for: document.body.innerText.includes('site-vitrine') && document.body.innerText.includes('base-postgres') && document.body.innerText.includes('resolution-dns')
+  alt: "Page de statut Gatus listant les endpoints surveillés, regroupés par catégorie web, donnees et reseau"
+  after: "### Regrouper les endpoints"
+
+- output: gatus-detail-http.png
+  url: http://localhost:8080/
+  width: 1440
+  height: 900
+  wait_for: document.body.innerText.includes('site-vitrine')
+  javascript: |
+    new Promise(done => {
+      // La page peut se recharger brièvement (reload du watcher de config Gatus) : on réessaie.
+      let tries = 0;
+      const tryClick = () => {
+        const matches = [...document.querySelectorAll('*')].filter(e => e.children.length === 0 && e.textContent.includes('site-vitrine'));
+        if (matches.length) {
+          matches.sort((a, b) => a.textContent.length - b.textContent.length);
+          (matches[0].closest('a') || matches[0]).click();
+          setTimeout(done, 1500);
+        } else if (++tries < 30) {
+          setTimeout(tryClick, 500);
+        } else {
+          done();
+        }
+      };
+      tryClick();
+    })
+  alt: "Page de détail de l'endpoint HTTP site-vitrine dans Gatus, avec le temps de réponse moyen et l'historique des dernières vérifications"
+  after: "### Health check HTTP"
+
+- output: gatus-detail-tcp.png
+  url: http://localhost:8080/
+  width: 1440
+  height: 900
+  wait_for: document.body.innerText.includes('base-postgres')
+  javascript: |
+    new Promise(done => {
+      // La page peut se recharger brièvement (reload du watcher de config Gatus) : on réessaie.
+      let tries = 0;
+      const tryClick = () => {
+        const matches = [...document.querySelectorAll('*')].filter(e => e.children.length === 0 && e.textContent.includes('base-postgres'));
+        if (matches.length) {
+          matches.sort((a, b) => a.textContent.length - b.textContent.length);
+          (matches[0].closest('a') || matches[0]).click();
+          setTimeout(done, 1500);
+        } else if (++tries < 30) {
+          setTimeout(tryClick, 500);
+        } else {
+          done();
+        }
+      };
+      tryClick();
+    })
+  alt: "Page de détail de l'endpoint TCP base-postgres dans Gatus, utilisé pour vérifier qu'un port de base de données reste ouvert"
+  after: "### Health check TCP"
