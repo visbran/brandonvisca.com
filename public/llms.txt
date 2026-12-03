@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-02
-# Total articles : 266
+# Dernière mise à jour : 2026-12-03
+# Total articles : 267
+
+## Gatus Docker : page de statut et health checks en YAML
+URL: https://brandonvisca.com/gatus-docker-page-statut-health-check/
+Description: Gatus Docker transforme tes health checks HTTP, DNS et TCP en page de statut YAML, avec alertes et un comparatif face à Uptime Kuma.
+Tags: docker, linux, monitoring, intermediaire
+Publié: 2026-12-03T11:02:19+01:00
 
 ## Tinyauth Docker : une authentification légère devant tes services
 URL: https://brandonvisca.com/tinyauth-docker-authentification-legere/
