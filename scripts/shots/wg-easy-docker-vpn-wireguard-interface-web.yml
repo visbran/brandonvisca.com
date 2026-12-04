@@ -1,0 +1,41 @@
+# Instance jetable : voir wg-easy-docker-vpn-wireguard-interface-web.compose.yml
+- output: wg-easy-clients.png
+  url: http://localhost:51821/
+  auth: wg-easy-docker-vpn-wireguard-interface-web
+  width: 1440
+  height: 900
+  wait: 2500
+  alt: "Liste des clients WireGuard dans l'interface web de wg-easy, avec plusieurs appareils enregistrés et leur statut"
+  after: "wg-easy Docker : l'interface qui enlève la friction de WireGuard"
+
+- output: wg-easy-nouveau-client.png
+  url: http://localhost:51821/
+  auth: wg-easy-docker-vpn-wireguard-interface-web
+  width: 1440
+  height: 900
+  wait: 2500
+  alt: "Formulaire d'ajout d'un nouveau client WireGuard ouvert depuis le bouton New Client de wg-easy"
+  after: "Premier démarrage et sécurisation de l'accès web"
+  javascript: |
+    new Promise(done => {
+      const btn = [...document.querySelectorAll('button')].find(b => b.textContent.trim() === 'New');
+      if (btn) btn.click();
+      setTimeout(() => {
+        const input = document.querySelector('[role=dialog] input[type=text], [role=dialog] input:not([type])');
+        if (input) {
+          const setter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value').set;
+          setter.call(input, 'Montre-Connectee');
+          input.dispatchEvent(new Event('input', { bubbles: true }));
+        }
+        setTimeout(done, 400);
+      }, 1500);
+    })
+
+- output: wg-easy-admin-config.png
+  url: http://localhost:51821/admin/config
+  auth: wg-easy-docker-vpn-wireguard-interface-web
+  width: 1440
+  height: 900
+  wait: 2500
+  alt: "Panneau d'administration de wg-easy, section Config, affichant l'hôte public et le port utilisés par les clients"
+  after: "Premier démarrage et sécurisation de l'accès web"

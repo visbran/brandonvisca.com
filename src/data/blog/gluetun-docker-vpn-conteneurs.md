@@ -128,6 +128,8 @@ Pour surveiller que ton kill switch tient dans le temps et détecter une coupure
 
 💡 À lire aussi : [OPNsense vs pfSense : quel pare-feu pour ton homelab en 2026](/opnsense-vs-pfsense-pare-feu-homelab/), dans la même veine que cet article.
 
+💡 À lire aussi : [wg-easy Docker : ton VPN WireGuard avec interface web](/wg-easy-docker-vpn-wireguard-interface-web/), dans la même veine que cet article.
+
 ## Conclusion
 
 Gluetun docker fait une chose, et il la fait bien : isoler un tunnel VPN dans un conteneur jetable, avec un kill switch qui ne laisse rien fuiter quand ça tombe. T'évites le VPN système qui englobe toute ta machine, tu gardes un découpage net entre ce qui doit sortir masqué et ce qui n'en a pas besoin.

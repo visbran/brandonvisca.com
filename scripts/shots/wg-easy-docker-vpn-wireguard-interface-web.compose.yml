@@ -1,0 +1,30 @@
+# Instance jetable pour les captures de l'article wg-easy Docker.
+# Même image que l'article (ghcr.io/wg-easy/wg-easy), tag épinglé sur la dernière release stable (v15.5.0).
+# INIT_* permet de sauter le wizard de première connexion pour créer directement le compte admin.
+services:
+  wg-easy:
+    container_name: wg-easy-shots
+    image: ghcr.io/wg-easy/wg-easy:15.5.0
+    restart: unless-stopped
+    environment:
+      - INSECURE=true
+      - INIT_ENABLED=true
+      - INIT_USERNAME=demo-admin
+      - INIT_PASSWORD=demo-captures-2026
+      - INIT_HOST=vpn.homelab-demo.test
+      - INIT_PORT=51820
+    volumes:
+      - etc_wireguard:/etc/wireguard
+      - /lib/modules:/lib/modules:ro
+    ports:
+      - "51821:51821/tcp"
+      - "51820:51820/udp"
+    cap_add:
+      - NET_ADMIN
+      - SYS_MODULE
+    sysctls:
+      - net.ipv4.ip_forward=1
+      - net.ipv4.conf.all.src_valid_mark=1
+
+volumes:
+  etc_wireguard:
