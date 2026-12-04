@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-03
-# Total articles : 267
+# Dernière mise à jour : 2026-12-04
+# Total articles : 268
+
+## wg-easy Docker : ton VPN WireGuard avec interface web
+URL: https://brandonvisca.com/wg-easy-docker-vpn-wireguard-interface-web/
+Description: Déploie wg-easy Docker : interface web pour gérer ton VPN WireGuard, Docker Compose, wizard v15 et ajout simple des peers clients.
+Tags: reseau, docker, vpn, wireguard, intermediaire
+Publié: 2026-12-04T11:01:14+01:00
 
 ## Gatus Docker : page de statut et health checks en YAML
 URL: https://brandonvisca.com/gatus-docker-page-statut-health-check/
