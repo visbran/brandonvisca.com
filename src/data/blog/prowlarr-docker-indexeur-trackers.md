@@ -279,6 +279,8 @@ Techniquement oui, Prowlarr a une fonction de recherche manuelle qui te permet d
 
 Non. Prowlarr est très léger. En usage normal, il consomme moins de 200 Mo de RAM et une fraction de CPU. Les pics surviennent uniquement pendant les synchros massives ou quand tu lances une recherche manuelle sur plusieurs trackers simultanément.
 
+💡 À lire aussi : [Bazarr Docker : sous-titres automatiques pour Sonarr et Radarr](/bazarr-docker-sous-titres-automatiques/), dans la même veine que cet article.
+
 ## Conclusion
 
 Prowlarr est le ciment qui relie toutes les briques de ton mediacenter. En centralisant la gestion de tes indexeurs et en synchronisant automatiquement avec Radarr, Sonarr et le reste de l'écosystème, il t'évite des heures de configuration répétitive et réduit les erreurs humaines.

@@ -225,6 +225,8 @@ Sonarr stocke tout dans `/config` : séries suivies, profils de qualité, histor
 - Sonarr a peut-être créé un nouveau dossier de saison après le dernier scan Jellyfin. Force un scan manuel ou configure le webhook comme expliqué plus haut.
 - Vérifie que le format de renommage correspond bien à ce que Jellyfin attend (`Nom - S01E01 - Titre`).
 
+💡 À lire aussi : [Bazarr Docker : sous-titres automatiques pour Sonarr et Radarr](/bazarr-docker-sous-titres-automatiques/), dans la même veine que cet article.
+
 ## Conclusion
 
 Sonarr transforme la gestion de tes séries en un processus invisible. Tu ajoutes une série une fois, tu configures ton profil de qualité, et il fait le reste : recherche, téléchargement, renommage, organisation. Couplé à Docker, tu obtiens un service propre, isolé et facile à sauvegarder.
