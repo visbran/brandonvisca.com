@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-04
-# Total articles : 268
+# Dernière mise à jour : 2026-12-05
+# Total articles : 269
+
+## Bazarr Docker : sous-titres automatiques pour Sonarr et Radarr
+URL: https://brandonvisca.com/bazarr-docker-sous-titres-automatiques/
+Description: Installe Bazarr avec Docker pour automatiser le téléchargement des sous-titres. Guide bazarr docker complet avec docker-compose, Sonarr et Radarr.
+Tags: docker, auto-hebergement, sonarr, radarr, mediacenter, intermediaire
+Publié: 2026-12-05T11:01:14+01:00
 
 ## wg-easy Docker : ton VPN WireGuard avec interface web
 URL: https://brandonvisca.com/wg-easy-docker-vpn-wireguard-interface-web/
