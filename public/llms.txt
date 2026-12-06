@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-05
-# Total articles : 269
+# Dernière mise à jour : 2026-12-06
+# Total articles : 270
+
+## Frigate Docker : vidéosurveillance avec détection d'objets locale
+URL: https://brandonvisca.com/frigate-docker-nvr-detection-objets/
+Description: Installe Frigate Docker pour une vidéosurveillance NVR open source avec détection d'objets locale, sans cloud ni abonnement caméra.
+Tags: auto-hebergement, docker, monitoring, stockage, intermediaire
+Publié: 2026-12-06T11:02:18+01:00
 
 ## Bazarr Docker : sous-titres automatiques pour Sonarr et Radarr
 URL: https://brandonvisca.com/bazarr-docker-sous-titres-automatiques/
