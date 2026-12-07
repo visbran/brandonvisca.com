@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-06
-# Total articles : 270
+# Dernière mise à jour : 2026-12-07
+# Total articles : 271
+
+## HaGeZi : choisir ses listes de blocage DNS sans tout casser
+URL: https://brandonvisca.com/hagezi-listes-blocage-dns/
+Description: HaGeZi propose plusieurs listes de blocage DNS, de Light à Ultimate : comment choisir la bonne, l'installer et éviter de casser tes sites favoris.
+Tags: securite, reseau, dns, intermediaire
+Publié: 2026-12-07T11:02:14+01:00
 
 ## Frigate Docker : vidéosurveillance avec détection d'objets locale
 URL: https://brandonvisca.com/frigate-docker-nvr-detection-objets/
