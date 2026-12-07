@@ -166,6 +166,8 @@ Côté sécurité, trois points à vérifier une fois ta configuration en place 
 
 💡 À lire aussi : [NetworkManager CLI : configurer le réseau comme un pro](/networkmanager-cli-configurer-reseau/), dans la même veine que cet article.
 
+💡 À lire aussi : [HaGeZi : choisir ses listes de blocage DNS sans tout casser](/hagezi-listes-blocage-dns/), dans la même veine que cet article.
+
 ## Conclusion
 
 Netplan Linux ne révolutionne pas la mise en réseau sous Linux, il la rend juste lisible et reproductible. Un fichier YAML versionnable dans `git`, une syntaxe commune entre DHCP et IP statique, et deux commandes, `try` puis `apply`, qui te protègent du scénario classique où tu te coupes toi-même l'accès à ton propre serveur.

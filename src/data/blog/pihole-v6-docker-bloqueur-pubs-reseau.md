@@ -116,6 +116,8 @@ Quelques galères qui reviennent souvent avec Pi-hole v6 en Docker, et leur sort
 
 Une fois tout ça stabilisé, pense à la supervision de la brique elle-même : [SNMPd Docker : monitorer ton réseau simplement](/snmpd-docker-monitorer-reseau/) te permet de garder un œil sur la charge et la dispo du conteneur, histoire de ne pas découvrir une panne de Pi-hole v6 seulement quand plus personne n'arrive à charger la moindre page.
 
+💡 À lire aussi : [HaGeZi : choisir ses listes de blocage DNS sans tout casser](/hagezi-listes-blocage-dns/), dans la même veine que cet article.
+
 ## Conclusion
 
 Pi-hole v6 reste exactement ce qu'il a toujours été : la brique la plus rentable d'un homelab, un bloqueur de pubs réseau qui protège tous tes appareils d'un coup, sans extension, sans config côté client. La v6 ajoute une interface plus propre et une configuration plus cohérente, au prix d'une petite friction si tu migres depuis une v5 avec des variables d'environnement qui datent.
