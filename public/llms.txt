@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-07
-# Total articles : 271
+# Dernière mise à jour : 2026-12-08
+# Total articles : 272
+
+## Herdr : piloter tes agents de code dans des terminaux persistants (macOS, Windows, Linux)
+URL: https://brandonvisca.com/herdr-app-agents-code-terminaux-persistants/
+Description: Herdr fait tourner Claude Code et Codex dans des terminaux persistants, sur macOS, Windows et Linux. Installation, usage et limites réelles testées.
+Tags: macos, developpement, terminal, ssh, tailscale, intermediaire
+Publié: 2026-12-08T11:00:14+01:00
 
 ## HaGeZi : choisir ses listes de blocage DNS sans tout casser
 URL: https://brandonvisca.com/hagezi-listes-blocage-dns/
