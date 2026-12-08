@@ -157,6 +157,8 @@ Ladybird Browser n’est pas (encore) le navigateur que vous utiliserez demain m
 
 Le pari d’Andreas Kling et de son équipe tient en une phrase : prouver qu’on peut encore créer de la technologie indépendante, financée proprement, sans compromis commerciaux. Dans un monde tech de plus en plus centralisé, c’est exactement le genre d’initiative qu’il faut soutenir.
 - - - - - -
+💡 À lire aussi : [Herdr : piloter tes agents de code dans des terminaux persistants (macOS, Windows, Linux)](/herdr-app-agents-code-terminaux-persistants/), dans la même veine que cet article.
+
 ## Soutenir le projet
 
 **Site officiel** : [ladybird.org](https://ladybird.org/)

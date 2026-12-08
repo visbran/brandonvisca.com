@@ -202,6 +202,8 @@ Les pièges qui reviennent le plus souvent :
 
 La vraie question c'est de savoir si tmux doit remplacer `screen`, ton vieux réflexe d'admin système, ou les alternatives plus récentes comme Zellij. Dans les faits, tmux reste le choix par défaut sur la quasi-totalité des serveurs que tu croiseras chez un client ou un hébergeur, ce qui en fait aussi le plus rentable à apprendre : tu le retrouveras partout, préinstallé ou à une commande `apt install` de distance.
 
+💡 À lire aussi : [Herdr : piloter tes agents de code dans des terminaux persistants (macOS, Windows, Linux)](/herdr-app-agents-code-terminaux-persistants/), dans la même veine que cet article.
+
 ## Conclusion
 
 Tmux ne fait qu'une chose : garder tes terminaux vivants, détachables, retrouvables. Mais cette seule chose change vraiment la façon de travailler en SSH, dès que tu dépasses la commande rapide de trente secondes. Vingt minutes pour apprendre le préfixe, les panneaux et un `.tmux.conf` minimal, et tu ne reviendras plus jamais à un terminal nu sur un serveur distant. Installe-le sur ton prochain serveur avant même d'y lancer quoi que ce soit, ça deviendra vite un réflexe comme un autre.
