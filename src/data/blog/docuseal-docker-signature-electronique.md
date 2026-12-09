@@ -171,6 +171,8 @@ La licence AGPLv3 mérite aussi réflexion si tu comptes un jour exposer DocuSea
 
 Enfin, l'envoi d'email dépend entièrement de ta propre configuration SMTP. Pas de serveur mail fiable configuré, pas de notification de signature qui arrive, et tes signataires restent bloqués sur un lien qu'ils n'ont jamais reçu.
 
+💡 À lire aussi : [Linkwarden Docker : tes favoris archivés avant qu'ils disparaissent](/linkwarden-docker-favoris-archives/), dans la même veine que cet article.
+
 ## Conclusion
 
 DocuSeal Docker coche la case que je cherchais depuis un moment : signer des documents proprement sans payer un abonnement mensuel pour trois signatures par trimestre. L'installation via Docker Compose prend un quart d'heure, la base PostgreSQL encaisse la charge d'une petite structure, et le certificat d'audit généré à chaque signature tient la route face à un client qui demande des garanties.
