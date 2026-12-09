@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-08
-# Total articles : 272
+# Dernière mise à jour : 2026-12-09
+# Total articles : 273
+
+## Linkwarden Docker : tes favoris archivés avant qu'ils disparaissent
+URL: https://brandonvisca.com/linkwarden-docker-favoris-archives/
+Description: Guide Linkwarden Docker : archive tes favoris en HTML et PDF avant qu'ils disparaissent, avec comparatif Karakeep et configuration Postgres.
+Tags: auto-hebergement, base-de-donnees, reverse-proxy, sauvegarde, intermediaire
+Publié: 2026-12-09T11:01:14+01:00
 
 ## Herdr : piloter tes agents de code dans des terminaux persistants (macOS, Windows, Linux)
 URL: https://brandonvisca.com/herdr-app-agents-code-terminaux-persistants/
