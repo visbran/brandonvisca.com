@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-09
-# Total articles : 273
+# Dernière mise à jour : 2026-12-10
+# Total articles : 274
+
+## Orca ADE : l'IDE open source qui fait tourner Claude Code et Codex en parallèle
+URL: https://brandonvisca.com/orca-ade-agents-code-worktrees/
+Description: Orca ADE fait tourner Claude Code, Codex et Cursor en parallèle dans des worktrees Git isolés. Installation macOS, workflow et limites à connaître.
+Tags: macos, developpement, git, terminal, homebrew, intermediaire
+Publié: 2026-12-10T11:01:14+01:00
 
 ## Linkwarden Docker : tes favoris archivés avant qu'ils disparaissent
 URL: https://brandonvisca.com/linkwarden-docker-favoris-archives/
