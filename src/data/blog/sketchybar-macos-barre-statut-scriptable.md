@@ -145,6 +145,8 @@ Si SketchyBar macOS t'a donné le goût de creuser l'écosystème des outils mac
 
 La comparaison honnête avec la barre native d'Apple tient en une phrase : macOS fait le minimum et le fait sans réglage, SketchyBar fait exactement ce que tu lui demandes et rien de plus, au prix du temps que tu mets à l'écrire. Pour un admin sys ou un dev qui passe ses journées devant son Mac, ce temps se rentabilise vite.
 
+💡 À lire aussi : [Orca ADE : l'IDE open source qui fait tourner Claude Code et Codex en parallèle](/orca-ade-agents-code-worktrees/), dans la même veine que cet article.
+
 ## Conclusion
 
 SketchyBar macOS n'est pas un outil pour quelqu'un qui veut juste une jolie horloge en haut de l'écran. C'est un outil pour quelqu'un qui en a marre des limites de la barre native et qui préfère écrire dix lignes de bash plutôt que d'attendre une mise à jour d'Apple qui ne viendra jamais. Chez moi, la config a mis plusieurs week-ends à se stabiliser, et elle continue de changer au fil de mes besoins.

@@ -157,6 +157,8 @@ Quelques soucis récurrents quand on configure Ghostty macOS pour la première f
 
 💡 À lire aussi : [SketchyBar macOS : la barre des menus entièrement scriptable](/sketchybar-macos-barre-statut-scriptable/), dans la même veine que cet article.
 
+💡 À lire aussi : [Orca ADE : l'IDE open source qui fait tourner Claude Code et Codex en parallèle](/orca-ade-agents-code-worktrees/), dans la même veine que cet article.
+
 ## Conclusion
 
 Ghostty macOS, au quotidien, n'est pas une révolution qui va faire disparaître iTerm2 du jour au lendemain, mais c'est clairement l'option la plus intéressante si tu veux un terminal natif, rapide, gratuit, et dont toute la config tient dans un fichier texte que tu peux versionner avec le reste de tes dotfiles.
