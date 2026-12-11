@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-10
-# Total articles : 274
+# Dernière mise à jour : 2026-12-11
+# Total articles : 275
+
+## Ghostfolio Docker : suivre ton patrimoine sans donner tes données
+URL: https://brandonvisca.com/ghostfolio-docker-suivi-portefeuille/
+Description: Déployer Ghostfolio Docker avec PostgreSQL et Redis pour suivre tes investissements et ton patrimoine sans dépendre d'un cloud tiers.
+Tags: auto-hebergement, base-de-donnees, sauvegarde, reverse-proxy, intermediaire
+Publié: 2026-12-11T11:02:14+01:00
 
 ## Orca ADE : l'IDE open source qui fait tourner Claude Code et Codex en parallèle
 URL: https://brandonvisca.com/orca-ade-agents-code-worktrees/
