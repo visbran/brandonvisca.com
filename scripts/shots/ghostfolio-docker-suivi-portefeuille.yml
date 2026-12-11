@@ -1,0 +1,27 @@
+# Instance jetable : voir ghostfolio-docker-suivi-portefeuille.compose.yml
+# Ghostfolio préfixe toutes ses routes client par la langue (middleware de
+# redirection côté API) : /home seul renvoie 404, il faut /en/home.
+- output: ghostfolio-dashboard.png
+  url: http://localhost:3333/en/home
+  auth: ghostfolio-docker-suivi-portefeuille
+  width: 1440
+  height: 900
+  wait: 3500
+  alt: "Tableau de bord Ghostfolio affichant la valeur totale du portefeuille, sa performance et ses positions"
+  after: "## Qu'est-ce que Ghostfolio exactement"
+- output: ghostfolio-comptes.png
+  url: http://localhost:3333/en/accounts
+  auth: ghostfolio-docker-suivi-portefeuille
+  width: 1440
+  height: 900
+  wait: 3000
+  alt: "Liste des comptes Ghostfolio avec leurs soldes respectifs en euros"
+  after: "### Créer tes comptes et saisir tes positions"
+- output: ghostfolio-allocations.png
+  url: http://localhost:3333/en/portfolio/allocations
+  auth: ghostfolio-docker-suivi-portefeuille
+  width: 1440
+  height: 900
+  wait: 3500
+  alt: "Répartition du portefeuille Ghostfolio par type d'actif et par position"
+  after: "### Sources de prix et actualisation"

@@ -169,6 +169,8 @@ Combine ce dump avec une copie du volume de données, et tu as une sauvegarde co
 
 Mon avis perso après avoir testé les deux chez moi : si tu n'as jamais touché à l'un ou l'autre, Linkwarden Docker reste le choix le plus simple à justifier auprès de quelqu'un d'autre, parce que ses collections ressemblent à quelque chose que tout le monde comprend déjà. Karakeep gagne clairement sur mobile et sur l'automatisation IA locale.
 
+💡 À lire aussi : [Ghostfolio Docker : suivre ton patrimoine sans donner tes données](/ghostfolio-docker-suivi-portefeuille/), dans la même veine que cet article.
+
 ## Conclusion
 
 Linkwarden Docker règle un problème que tu ne remarques que trop tard : le jour où le lien que tu avais mis de côté ne répond plus. Trois conteneurs, un `.env` à remplir, et tu as une archive qui t'appartient vraiment, pas juste une liste d'adresses qui espère que les sites visités resteront en ligne indéfiniment.

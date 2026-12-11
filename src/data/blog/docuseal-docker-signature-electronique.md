@@ -173,6 +173,8 @@ Enfin, l'envoi d'email dépend entièrement de ta propre configuration SMTP. Pas
 
 💡 À lire aussi : [Linkwarden Docker : tes favoris archivés avant qu'ils disparaissent](/linkwarden-docker-favoris-archives/), dans la même veine que cet article.
 
+💡 À lire aussi : [Ghostfolio Docker : suivre ton patrimoine sans donner tes données](/ghostfolio-docker-suivi-portefeuille/), dans la même veine que cet article.
+
 ## Conclusion
 
 DocuSeal Docker coche la case que je cherchais depuis un moment : signer des documents proprement sans payer un abonnement mensuel pour trois signatures par trimestre. L'installation via Docker Compose prend un quart d'heure, la base PostgreSQL encaisse la charge d'une petite structure, et le certificat d'audit généré à chaque signature tient la route face à un client qui demande des garanties.
