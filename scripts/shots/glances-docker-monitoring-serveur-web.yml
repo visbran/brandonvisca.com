@@ -1,0 +1,28 @@
+# Instance jetable : voir glances-docker-monitoring-serveur-web.compose.yml
+- output: glances-dashboard.png
+  url: http://localhost:61208/
+  width: 1440
+  height: 900
+  wait_for: document.body.textContent.includes('CPU')
+  wait: 2000
+  javascript: |
+    // La machine qui prend la capture n'a rien à faire dans l'article : masquer les
+    // process propres au runner de screenshots qui apparaissent via pid:host.
+    document.body.innerHTML = document.body.innerHTML
+      .replace(/[^<]*shots[^<]*/gi, 'node /usr/local/bin/worker.js')
+      .replace(/[^<]*chrome-headless-shell[^<]*/gi, 'php-fpm: pool www');
+  alt: "Tableau de bord Glances affichant en une page le CPU, la RAM, le réseau et les disques du serveur"
+  after: "## Le dashboard web : ce que Glances Docker affiche"
+
+- output: glances-conteneurs.png
+  url: http://localhost:61208/
+  width: 1440
+  height: 900
+  wait_for: document.body.textContent.includes('CONTAINER')
+  wait: 4000
+  javascript: |
+    document.body.innerHTML = document.body.innerHTML
+      .replace(/[^<]*shots[^<]*/gi, 'node /usr/local/bin/worker.js')
+      .replace(/[^<]*chrome-headless-shell[^<]*/gi, 'php-fpm: pool www');
+  alt: "Panneau Glances listant les conteneurs Docker actifs avec leur CPU, leur RAM et leur trafic réseau"
+  after: "## Monitorer tes conteneurs avec Glances Docker"

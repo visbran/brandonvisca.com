@@ -208,6 +208,8 @@ Bon, on va pas se mentir : Gatus Docker demande un peu plus de rigueur au dépar
 
 Les deux ne remplacent pas un vrai stack de métriques. Si tu veux creuser l'usage CPU, RAM et réseau de chaque conteneur dans le détail, pas juste savoir s'il répond, direction [Grafana Prometheus Docker, monitoring pro pour 0€](/grafana-prometheus-docker-monitoring-pro/) qui couvre cette couche-là en complément de ta page de statut.
 
+💡 À lire aussi : [Glances Docker : surveiller ton serveur depuis le navigateur](/glances-docker-monitoring-serveur-web/), dans la même veine que cet article.
+
 ## Conclusion
 
 Chez moi, Gatus Docker tourne depuis des mois avec une trentaine d'endpoints répartis entre web, DNS et bases de données, dans un seul fichier YAML versionné à côté de mes autres `docker-compose.yml`. Spoiler : ça va marcher pareil chez toi.

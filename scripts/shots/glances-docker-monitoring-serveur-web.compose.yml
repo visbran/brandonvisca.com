@@ -1,0 +1,19 @@
+services:
+  glances:
+    image: nicolargo/glances:5.0.0.1-full
+    container_name: glances
+    restart: unless-stopped
+    pid: host
+    ports:
+      - "61208-61209:61208-61209"
+    environment:
+      - GLANCES_OPT=-w
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+  # Conteneurs de démo, pour que le panneau "conteneurs" ne soit pas vide
+  web-frontend:
+    image: nginx:1.29-alpine
+    container_name: web-frontend
+  cache-redis:
+    image: redis:8-alpine
+    container_name: cache-redis

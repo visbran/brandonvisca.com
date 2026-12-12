@@ -145,6 +145,8 @@ Face à Webmin, la différence est plus nette encore. Webmin est plus ancien, av
 
 💡 À lire aussi : [Samba Docker : partage de fichiers Windows/Linux](/samba-docker-partage-fichiers/), dans la même veine que cet article.
 
+💡 À lire aussi : [Glances Docker : surveiller ton serveur depuis le navigateur](/glances-docker-monitoring-serveur-web/), dans la même veine que cet article.
+
 ## Conclusion
 
 Cockpit ne remplace pas ton terminal, et ce n'est pas son objectif. Ce qu'il apporte, c'est une vue d'ensemble de ton serveur, accessible depuis n'importe quel navigateur, sans bricolage supplémentaire. Ajoute cockpit docker par-dessus et tu obtiens un point d'entrée unique pour surveiller autant tes conteneurs que le système qui les héberge.
