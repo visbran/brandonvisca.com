@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-11
-# Total articles : 275
+# Dernière mise à jour : 2026-12-12
+# Total articles : 276
+
+## Glances Docker : surveiller ton serveur depuis le navigateur
+URL: https://brandonvisca.com/glances-docker-monitoring-serveur-web/
+Description: Installe Glances Docker pour monitorer CPU, RAM, disques et conteneurs en temps réel depuis ton navigateur, sans configuration lourde.
+Tags: linux, monitoring, dashboard, intermediaire
+Publié: 2026-12-12T11:01:14+01:00
 
 ## Ghostfolio Docker : suivre ton patrimoine sans donner tes données
 URL: https://brandonvisca.com/ghostfolio-docker-suivi-portefeuille/
