@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-12
-# Total articles : 276
+# Dernière mise à jour : 2026-12-13
+# Total articles : 277
+
+## Homarr Docker : un dashboard homelab qui se configure à la souris
+URL: https://brandonvisca.com/homarr-docker-dashboard-homelab/
+Description: Guide complet pour installer Homarr docker avec Docker Compose, configurer ses widgets et le comparer à Homepage et Homer sur ton homelab.
+Tags: docker, auto-hebergement, dashboard, intermediaire
+Publié: 2026-12-13T11:01:14+01:00
 
 ## Glances Docker : surveiller ton serveur depuis le navigateur
 URL: https://brandonvisca.com/glances-docker-monitoring-serveur-web/
