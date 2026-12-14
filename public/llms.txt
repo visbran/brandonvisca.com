@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-13
-# Total articles : 277
+# Dernière mise à jour : 2026-12-14
+# Total articles : 278
+
+## Termix Docker : un terminal SSH et tes serveurs dans le navigateur
+URL: https://brandonvisca.com/termix-docker-terminal-ssh-web/
+Description: Termix Docker centralise SSH, bureau distant et fichiers de tes serveurs dans un navigateur. Installation Docker Compose et comparatif avec Termius.
+Tags: linux, docker, ssh, terminal, intermediaire
+Publié: 2026-12-14T11:00:57+01:00
 
 ## Homarr Docker : un dashboard homelab qui se configure à la souris
 URL: https://brandonvisca.com/homarr-docker-dashboard-homelab/
