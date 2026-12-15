@@ -157,6 +157,8 @@ Enfin, sans persistance activée, un crash ou une mise à jour d'image te fait p
 
 💡 À lire aussi : [Ollama + Open WebUI Docker : ton ChatGPT 100 % local](/ollama-open-webui-docker-ia-locale/), dans la même veine que cet article.
 
+💡 À lire aussi : [Coolify Docker : déployer tes apps et tes bases sans compose à la main](/coolify-docker-paas-auto-heberge/), dans la même veine que cet article.
+
 ## Conclusion
 
 Redis Docker coche toutes les cases pour qui veut une base clé-valeur rapide sans usine à gaz : une image officielle bien maintenue, une config qui tient en un fichier compose, et des cas d'usage concrets dès le premier déploiement. Mot de passe, volume persistant, réseau interne, ces trois réflexes suffisent à passer d'un test jetable à un service fiable dans ta stack.

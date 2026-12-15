@@ -98,6 +98,8 @@ Côté sauvegardes, Dokploy planifie des dumps réguliers de tes bases de donné
 
 ⚠️ Points de vigilance : le mode Swarm imposé par l'installeur peut surprendre si tu gérais déjà du Docker Compose classique sur la même machine. L'interface change encore assez vite entre versions, certains écrans bougent d'une mise à jour à l'autre. Et sur un serveur unique, Dokploy reste un point de défaillance unique : si la machine tombe, toutes tes apps tombent avec elle, panneau d'administration compris. Le mode multi-serveurs existe justement pour limiter ce risque.
 
+💡 À lire aussi : [Coolify Docker : déployer tes apps et tes bases sans compose à la main](/coolify-docker-paas-auto-heberge/), dans la même veine que cet article.
+
 ## Conclusion
 
 Dokploy Docker fait ce qu'il promet : retrouver le confort d'un PaaS façon Vercel ou Heroku, sans la facture qui grimpe avec le trafic. L'installation prend cinq minutes, le déploiement depuis Git marche du premier coup, et les templates t'évitent de réécrire des stacks Compose pour les outils les plus courants.
