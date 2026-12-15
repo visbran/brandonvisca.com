@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-14
-# Total articles : 278
+# Dernière mise à jour : 2026-12-15
+# Total articles : 279
+
+## Coolify Docker : déployer tes apps et tes bases sans compose à la main
+URL: https://brandonvisca.com/coolify-docker-paas-auto-heberge/
+Description: Coolify Docker : installe ce PaaS open source en 5 minutes sur ton serveur, déploie apps et bases de données sans écrire de compose.
+Tags: docker, reverse-proxy, ci-cd, base-de-donnees, intermediaire
+Publié: 2026-12-15T11:00:56+01:00
 
 ## Termix Docker : un terminal SSH et tes serveurs dans le navigateur
 URL: https://brandonvisca.com/termix-docker-terminal-ssh-web/
