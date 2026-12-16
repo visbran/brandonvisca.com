@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-15
-# Total articles : 279
+# Dernière mise à jour : 2026-12-16
+# Total articles : 280
+
+## NetAlertX Docker : savoir en continu qui est connecté à ton réseau
+URL: https://brandonvisca.com/netalertx-docker-surveillance-reseau/
+Description: Déploie NetAlertX Docker pour surveiller en continu les appareils connectés à ton réseau et recevoir une alerte à la moindre intrusion.
+Tags: reseau, docker, monitoring, dashboard, intermediaire
+Publié: 2026-12-16T11:02:45+01:00
 
 ## Coolify Docker : déployer tes apps et tes bases sans compose à la main
 URL: https://brandonvisca.com/coolify-docker-paas-auto-heberge/
