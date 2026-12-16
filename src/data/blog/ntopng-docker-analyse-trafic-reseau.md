@@ -114,6 +114,8 @@ Pour un homelab ou un petit réseau, la Community fait largement le travail. Les
 
 💡 Pour centraliser les métriques de ntopng et d'autres services dans un seul écran, [Glance Docker](/glance-docker-dashboard-homelab/) fait un bon tableau de bord d'accueil pour ton homelab.
 
+💡 À lire aussi : [NetAlertX Docker : savoir en continu qui est connecté à ton réseau](/netalertx-docker-surveillance-reseau/), dans la même veine que cet article.
+
 ## Conclusion
 
 ntopng Docker répond à une question simple et mal couverte par la plupart des outils réseau grand public : qui consomme quoi, maintenant, sur mon réseau. L'édition Community, gratuite et open source, couvre déjà l'essentiel pour un homelab ou une petite infra, et le conteneur officiel se lance en une commande une fois l'interface réseau identifiée et le mode host activé.
