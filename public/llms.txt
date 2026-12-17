@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-16
-# Total articles : 280
+# Dernière mise à jour : 2026-12-17
+# Total articles : 281
+
+## Reactive Resume Docker : ton CV en ligne, versionné et sans tracker
+URL: https://brandonvisca.com/reactive-resume-docker-cv-auto-heberge/
+Description: Reactive Resume Docker : installe ton créateur de CV open source, sans tracker, avec export PDF illimité et sauvegarde versionnée sur ton serveur.
+Tags: auto-hebergement, docker, guide, sauvegarde, intermediaire
+Publié: 2026-12-17T11:02:21+01:00
 
 ## NetAlertX Docker : savoir en continu qui est connecté à ton réseau
 URL: https://brandonvisca.com/netalertx-docker-surveillance-reseau/
