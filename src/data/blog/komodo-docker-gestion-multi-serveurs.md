@@ -170,6 +170,8 @@ Sauvegarde le volume `mongo-data` avec la même rigueur que n'importe quelle bas
 
 💡 À lire aussi : [DIUN Docker : être alerté quand une image change sur le registre](/diun-docker-notification-image-registry/), dans la même veine que cet article.
 
+💡 À lire aussi : [Appsmith Docker : des panneaux d'admin internes sans écrire de front](/appsmith-docker-low-code-auto-heberge/), dans la même veine que cet article.
+
 ## Conclusion
 
 Komodo Docker ne réinvente pas la gestion de conteneurs, il répare le vrai problème : celui d'avoir trois, quatre, dix serveurs Docker et aucune vue d'ensemble cohérente. L'architecture Core/Periphery est simple à comprendre, l'installation tient en deux commandes par serveur, et le fait que tout soit gratuit et open source sous GPL-3.0 enlève une friction que Portainer impose dès que tu veux du contrôle d'accès avancé.
