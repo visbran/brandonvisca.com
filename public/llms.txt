@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-17
-# Total articles : 281
+# Dernière mise à jour : 2026-12-18
+# Total articles : 282
+
+## Appsmith Docker : des panneaux d'admin internes sans écrire de front
+URL: https://brandonvisca.com/appsmith-docker-low-code-auto-heberge/
+Description: Déploie Appsmith Docker en Compose pour fabriquer des panneaux d'admin internes connectés à ta base de données, sans écrire une ligne de frontend.
+Tags: docker, dashboard, base-de-donnees, automation, intermediaire
+Publié: 2026-12-18T11:01:56+01:00
 
 ## Reactive Resume Docker : ton CV en ligne, versionné et sans tracker
 URL: https://brandonvisca.com/reactive-resume-docker-cv-auto-heberge/
