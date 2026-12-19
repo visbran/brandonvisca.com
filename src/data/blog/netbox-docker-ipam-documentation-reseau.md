@@ -178,6 +178,8 @@ Pense aussi au volume des fichiers média (images, pièces jointes de devices) s
 
 Pour garder une horloge cohérente entre NetBox et le reste de ton infra, notamment pour que les dates du Change Logging soient fiables, un serveur NTP correctement synchronisé comme [Chrony](/chrony-docker-serveur-ntp-homelab/) évite les décalages agaçants dans les historiques.
 
+💡 À lire aussi : [OliveTin Docker : des boutons web pour tes scripts shell](/olivetin-docker-interface-web-commandes/), dans la même veine que cet article.
+
 ## Conclusion
 
 NetBox Docker n'est pas magique : il ne découvre pas ton réseau à ta place, tu dois quand même rentrer la donnée. Mais une fois que c'est fait, tu passes d'un tas de fichiers épars et jamais à jour à une base unique, interrogeable, versionnée dans son historique, et branchable à n'importe quel outil d'automatisation.
