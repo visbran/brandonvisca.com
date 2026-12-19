@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-18
-# Total articles : 282
+# Dernière mise à jour : 2026-12-19
+# Total articles : 283
+
+## OliveTin Docker : des boutons web pour tes scripts shell
+URL: https://brandonvisca.com/olivetin-docker-interface-web-commandes/
+Description: OliveTin Docker donne une interface web à tes scripts shell : boutons sécurisés, arguments, config.yaml versionnable et contrôle d'accès pour ton homelab.
+Tags: docker, sysadmin, automation, intermediaire
+Publié: 2026-12-19T11:02:57+01:00
 
 ## Appsmith Docker : des panneaux d'admin internes sans écrire de front
 URL: https://brandonvisca.com/appsmith-docker-low-code-auto-heberge/
