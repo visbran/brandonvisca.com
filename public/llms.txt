@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-19
-# Total articles : 283
+# Dernière mise à jour : 2026-12-20
+# Total articles : 284
+
+## Plane Docker : un Jira auto-hébergé pour piloter tes projets
+URL: https://brandonvisca.com/plane-docker-gestion-projet-auto-heberge/
+Description: Plane Docker : installe cette alternative open source à Jira et Linear, gère tes projets, cycles et modules sans payer d'abonnement mensuel.
+Tags: auto-hebergement, docker, dashboard, wiki, intermediaire
+Publié: 2026-12-20T11:00:57+01:00
 
 ## OliveTin Docker : des boutons web pour tes scripts shell
 URL: https://brandonvisca.com/olivetin-docker-interface-web-commandes/
