@@ -153,6 +153,8 @@ Le dossier `./appdata` contient la base de données et toute ta configuration. C
 
 **Je change de serveur et je veux tout migrer.** Utilise la fonction d'export de la configuration (format JSON) dans les paramètres, copie le fichier sur la nouvelle machine, et importe-le après la première installation. Garde la même `SECRET_ENCRYPTION_KEY` si tu veux que les jetons chiffrés restent lisibles.
 
+💡 À lire aussi : [Plane Docker : un Jira auto-hébergé pour piloter tes projets](/plane-docker-gestion-projet-auto-heberge/), dans la même veine que cet article.
+
 ## Conclusion
 
 Homarr docker, c'est le dashboard homelab pour qui préfère cliquer plutôt qu'éditer. Tu perds en légèreté face à Homer ou Homepage, tu gagnes en confort d'usage, en authentification native et en intégrations qui vont jusqu'à piloter tes conteneurs. Si ton homelab a dépassé le stade de la page de favoris et que plusieurs personnes y mettent les pieds, c'est exactement le genre d'outil qui justifie les 200 Mo de RAM qu'il demande.

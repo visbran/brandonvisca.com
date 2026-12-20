@@ -171,6 +171,8 @@ Le volume `./data` conserve ton compte admin et la configuration de l'interface 
 
 💡 À lire aussi : [Homarr Docker : un dashboard homelab qui se configure à la souris](/homarr-docker-dashboard-homelab/), dans la même veine que cet article.
 
+💡 À lire aussi : [Plane Docker : un Jira auto-hébergé pour piloter tes projets](/plane-docker-gestion-projet-auto-heberge/), dans la même veine que cet article.
+
 ## Conclusion
 
 Dockge Docker ne révolutionne rien, et c'est exactement pour ça que je l'ai gardé. C'est une interface honnête sur des fichiers Compose honnêtes, sans base de données propriétaire à migrer si un jour tu changes d'outil. Pour qui gère plus de deux ou trois stacks sur un serveur, le gain de confort dépasse largement le temps d'installation.
