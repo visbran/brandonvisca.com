@@ -163,6 +163,8 @@ docker logs tinyauth
 
 ⚠️ Garde une session SSH ouverte pendant toute la phase de configuration. Si une règle d'accès mal écrite te bloque dehors, tu dois pouvoir éditer directement le fichier compose et redémarrer le conteneur sans passer par l'interface web.
 
+💡 À lire aussi : [Anubis Docker : filtrer les crawlers IA devant ton reverse proxy](/anubis-docker-bloquer-crawlers-ia/), dans la même veine que cet article.
+
 ## Conclusion
 
 Tinyauth Docker occupe une place que ni un auth basique de reverse proxy, ni un Authentik complet ne couvrent bien : une vraie session avec TOTP et OAuth, pour un coût de configuration proche de zéro. Tu n'as pas besoin d'apprendre un vocabulaire de flows ou d'outposts pour bloquer l'accès anonyme à tes services.

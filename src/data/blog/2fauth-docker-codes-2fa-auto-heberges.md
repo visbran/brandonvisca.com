@@ -158,6 +158,8 @@ Un décalage NTP, même petit, suffit à désynchroniser tous les codes génér�
 
 💡 À lire aussi : [Tinyauth Docker : une authentification légère devant tes services](/tinyauth-docker-authentification-legere/), dans la même veine que cet article.
 
+💡 À lire aussi : [Anubis Docker : filtrer les crawlers IA devant ton reverse proxy](/anubis-docker-bloquer-crawlers-ia/), dans la même veine que cet article.
+
 ## Conclusion
 
 2FAuth Docker déplace ton second facteur d'un téléphone fragile vers une instance que tu contrôles, sauvegardes et restaures comme n'importe quel autre service auto-hébergé. La migration prend une soirée, service par service, et une fois en place tu n'as plus jamais à rouvrir un ticket de support parce que tu as changé de smartphone.
