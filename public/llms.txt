@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-20
-# Total articles : 284
+# Dernière mise à jour : 2026-12-21
+# Total articles : 285
+
+## Anubis Docker : filtrer les crawlers IA devant ton reverse proxy
+URL: https://brandonvisca.com/anubis-docker-bloquer-crawlers-ia/
+Description: Anubis Docker bloque les crawlers IA par preuve de travail devant Traefik, Caddy ou nginx : installation, policy bots et dépannage complets.
+Tags: securite, reverse-proxy, hardening, intermediaire
+Publié: 2026-12-21T11:01:21+01:00
 
 ## Plane Docker : un Jira auto-hébergé pour piloter tes projets
 URL: https://brandonvisca.com/plane-docker-gestion-projet-auto-heberge/
