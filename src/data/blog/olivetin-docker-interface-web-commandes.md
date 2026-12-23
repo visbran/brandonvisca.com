@@ -141,6 +141,8 @@ Face à Portainer, la différence de périmètre est nette. Portainer gère le c
 
 Face à Cockpit, l'écart est similaire à celui avec Portainer sur le fond : Cockpit expose l'administration système dans son ensemble (stockage, réseau, comptes, logs), avec un module dédié aux conteneurs. OliveTin ne gère rien de système par défaut, il se contente d'afficher des boutons pour des commandes arbitraires que tu définis. Les deux peuvent très bien cohabiter sur le même serveur, chacun répondant à un besoin différent.
 
+💡 À lire aussi : [Semaphore UI Docker : tes playbooks Ansible pilotés depuis une interface web](/semaphore-ui-docker-ansible-interface-web/), dans la même veine que cet article.
+
 ## Conclusion
 
 OliveTin ne remplace ni ton terminal, ni ton système de supervision, ni ton reverse proxy. Ce qu'il fait, c'est combler l'écart entre « j'ai un script qui marche » et « quelqu'un d'autre peut l'utiliser sans me déranger ». Un fichier YAML, un conteneur, et tes commandes shell deviennent accessibles à qui tu veux, avec les bons garde-fous d'accès.

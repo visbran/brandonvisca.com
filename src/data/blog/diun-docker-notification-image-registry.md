@@ -201,6 +201,8 @@ Le fichier `diun.db` dans `/data` garde l'historique de tous les manifestes anal
 
 💡 À lire aussi : [OliveTin Docker : des boutons web pour tes scripts shell](/olivetin-docker-interface-web-commandes/), dans la même veine que cet article.
 
+💡 À lire aussi : [Semaphore UI Docker : tes playbooks Ansible pilotés depuis une interface web](/semaphore-ui-docker-ansible-interface-web/), dans la même veine que cet article.
+
 ## Conclusion
 
 DIUN Docker fait une seule chose, et il la fait bien : te dire quand une image bouge, sans jamais décider à ta place de l'appliquer. Dans un contexte où l'alternative historique vient de fermer boutique, ce n'est plus juste une question de préférence personnelle, c'est devenu le choix par défaut pour qui garde un minimum de contrôle sur sa prod.
