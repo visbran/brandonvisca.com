@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-21
-# Total articles : 285
+# Dernière mise à jour : 2026-12-23
+# Total articles : 286
+
+## Semaphore UI Docker : tes playbooks Ansible pilotés depuis une interface web
+URL: https://brandonvisca.com/semaphore-ui-docker-ansible-interface-web/
+Description: Semaphore UI en Docker permet de piloter tes playbooks Ansible depuis un navigateur, sans l'usine à gaz d'AWX. Installation et configuration pas à pas.
+Tags: sysadmin, docker, automation, intermediaire
+Publié: 2026-12-23T11:06:39+01:00
 
 ## Anubis Docker : filtrer les crawlers IA devant ton reverse proxy
 URL: https://brandonvisca.com/anubis-docker-bloquer-crawlers-ia/
