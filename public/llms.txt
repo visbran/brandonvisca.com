@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-23
-# Total articles : 286
+# Dernière mise à jour : 2026-12-24
+# Total articles : 287
+
+## Blocky DNS Docker : un bloqueur de pub ultra léger en un seul binaire
+URL: https://brandonvisca.com/blocky-docker-dns-bloquant-leger/
+Description: Déploie Blocky DNS Docker pour bloquer pub et trackers sur tout ton réseau : config YAML simple, listes externes, comparatif avec Pi-hole et AdGuard Home.
+Tags: reseau, dns, monitoring, vpn, intermediaire
+Publié: 2026-12-24T11:00:57+01:00
 
 ## Semaphore UI Docker : tes playbooks Ansible pilotés depuis une interface web
 URL: https://brandonvisca.com/semaphore-ui-docker-ansible-interface-web/
