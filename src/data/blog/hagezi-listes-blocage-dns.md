@@ -123,6 +123,8 @@ N'oublie pas non plus la sauvegarde. La configuration de ton blocage DNS (ta lis
 
 Dernier point, et c'est un piège classique : si tu partages l'accès admin de ton DNS avec quelqu'un d'autre sur ton réseau (un proche, un collègue de homelab), ne file jamais le mot de passe par message en clair. Passe par un outil fait pour ça, comme ceux comparés dans [Partager un mot de passe sécurisé : 3 outils comparés](/partager-mot-de-passe-securise-comparatif/).
 
+💡 À lire aussi : [Blocky DNS Docker : un bloqueur de pub ultra léger en un seul binaire](/blocky-docker-dns-bloquant-leger/), dans la même veine que cet article.
+
 ## Conclusion
 
 Les listes de blocage DNS HaGeZi ne sont pas un bouton magique « bloquer tout le mauvais, garder tout le bon ». C'est un curseur que tu règles toi-même, entre protection large et risque de casse, et le bon réglage dépend entièrement de ton réseau, de tes usages, et de ta tolérance au débogage un dimanche soir.

@@ -1,0 +1,26 @@
+# Instance jetable : voir blocky-docker-dns-bloquant-leger.compose.yml
+# Blocky n'a pas d'interface web graphique par défaut : les captures montrent
+# ses vraies réponses sur l'API REST et l'endpoint Prometheus.
+- output: blocky-status.png
+  url: http://localhost:4000/api/blocking/status
+  width: 1440
+  height: 900
+  wait_for: document.body.textContent.length > 5
+  alt: "Réponse JSON de l'API REST de Blocky sur /api/blocking/status, confirmant que le blocage est actif"
+  after: "Un config.yml minimal qui marche tout de suite"
+
+- output: blocky-stats.png
+  url: http://localhost:4000/api/stats
+  width: 1440
+  height: 900
+  wait_for: document.body.textContent.length > 5
+  alt: "Réponse JSON de l'API REST de Blocky sur /api/stats, listant les domaines bloqués et les requêtes DNS traitées"
+  after: "Qu'est-ce que Blocky exactement ?"
+
+- output: blocky-metrics.png
+  url: http://localhost:4000/metrics
+  width: 1440
+  height: 900
+  wait_for: document.body.textContent.length > 5
+  alt: "Métriques Prometheus exposées par Blocky sur l'endpoint /metrics, avec les compteurs de requêtes DNS"
+  after: "Monitoring avec Prometheus"

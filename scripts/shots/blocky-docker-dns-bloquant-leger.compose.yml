@@ -1,0 +1,55 @@
+# Instance jetable : démarrée sur le runner, détruite après les captures.
+# Blocky n'a pas d'interface web : les captures montrent ses vraies réponses
+# JSON/texte sur l'API REST et l'endpoint Prometheus.
+services:
+  blocky:
+    image: ghcr.io/0xerr0r/blocky:v0.39.0
+    container_name: blocky
+    environment:
+      - TZ=Europe/Paris
+    configs:
+      - source: blocky-config
+        target: /app/config.yml
+    ports:
+      - "4000:4000/tcp"
+      - "5300:53/tcp"
+      - "5300:53/udp"
+
+  # Conteneur de démo : génère des requêtes DNS pour peupler les stats et les métriques.
+  client:
+    image: alpine:3.21
+    container_name: blocky-client
+    depends_on:
+      - blocky
+    command: ["sleep", "infinity"]
+
+configs:
+  blocky-config:
+    content: |
+      upstreams:
+        groups:
+          default:
+            - https://dns.cloudflare.com/dns-query
+            - https://dns.quad9.net/dns-query
+
+      blocking:
+        blackLists:
+          ads:
+            - |
+              doubleclick.net
+              adservice.exemple-demo.invalid
+              ads.exemple-demo.invalid
+              tracker.exemple-demo.invalid
+        clientGroupsBlock:
+          default:
+            - ads
+
+      ports:
+        dns: 53
+        http: 4000
+
+      statistics:
+        enable: true
+
+      prometheus:
+        enable: true
