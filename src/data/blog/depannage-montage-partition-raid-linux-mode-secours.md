@@ -55,10 +55,6 @@ La matrice RAID n’était pas formatée directement comme un système de fichie
 
 💡 À lire aussi : [Snapper Btrfs : snapshots et rollback Linux sans réinstaller](/snapper-btrfs-snapshots-rollback-linux/), dans la même veine que cet article.
 
-💡 À lire aussi : [Postfix OAuth2 vers Microsoft 365 : le relais qui tient](/relais-postfix-oauth2-microsoft-365/), dans la même veine que cet article.
-
-💡 À lire aussi : [Relais Postfix OAuth2 : cinq minutes après le redémarrage](/postfix-oauth2-post-mortem-relais/), dans la même veine que cet article.
-
 ## La solution
 
 La solution consistait à lister les partitions sur la matrice RAID :
