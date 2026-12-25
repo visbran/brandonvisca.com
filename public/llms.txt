@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
 # Dernière mise à jour : 2026-12-25
-# Total articles : 289
+# Total articles : 290
+
+## Relais Postfix OAuth2 : cinq minutes après le redémarrage
+URL: https://brandonvisca.com/postfix-oauth2-post-mortem-relais/
+Description: Post-mortem d'un relais Postfix OAuth2 vers Microsoft 365 : refresh accepté, écriture du jeton refusée dans le chroot, trois jours de courrier bloqué.
+Tags: linux, sysadmin, monitoring, avance
+Publié: 2026-12-25T14:36:17+01:00
 
 ## Postfix OAuth2 vers Microsoft 365 : le relais qui tient
 URL: https://brandonvisca.com/relais-postfix-oauth2-microsoft-365/
