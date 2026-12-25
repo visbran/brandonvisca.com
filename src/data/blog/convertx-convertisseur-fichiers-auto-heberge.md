@@ -142,6 +142,8 @@ Pour diagnostiquer n'importe lequel de ces cas sur ConvertX Docker, le réflexe 
 
 💡 À lire aussi : [Dawarich Docker : remplace Google Timeline auto-hébergé](/dawarich-google-timeline-auto-heberge/), dans la même veine que cet article.
 
+💡 À lire aussi : [Docmost Docker : un wiki d'équipe en édition collaborative temps réel](/docmost-docker-wiki-collaboratif-temps-reel/), dans la même veine que cet article.
+
 ## Conclusion
 
 ConvertX Docker coche les cases qui comptent pour un outil homelab : installation en un fichier, gratuit, open source, et surtout utile tous les jours sans qu'on y pense. Ce n'est pas l'outil le plus spectaculaire de la liste, mais c'est exactement le genre de brique qui t'évite de rouvrir vingt onglets de convertisseurs en ligne douteux dès qu'un format ne correspond pas.

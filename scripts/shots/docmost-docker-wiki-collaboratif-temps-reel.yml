@@ -1,0 +1,31 @@
+# Instance jetable : voir docmost-docker-wiki-collaboratif-temps-reel.compose.yml
+# Les __GUIDE_SLUG__ et __RUNBOOK_SLUG__ sont remplacés par setup.sh une fois les pages créées.
+- output: docmost-guide.png
+  url: "http://localhost:3000/s/general/p/__GUIDE_SLUG__"
+  auth: docmost-docker-wiki-collaboratif-temps-reel
+  width: 1440
+  height: 900
+  wait_for: document.body.innerText.includes('Guide de contribution')
+  wait: 2500
+  alt: "Page \"Guide de contribution\" ouverte dans l'éditeur de blocs de Docmost, avec les espaces Documentation, Infrastructure et Onboarding dans la barre latérale"
+  after: "## Qu'est-ce que Docmost, concrètement"
+
+- output: docmost-espace-infra.png
+  url: "http://localhost:3000/s/infrastructure"
+  auth: docmost-docker-wiki-collaboratif-temps-reel
+  width: 1440
+  height: 900
+  wait_for: document.body.innerText.includes('Infrastructure')
+  wait: 2500
+  alt: "Espace Infrastructure dans Docmost listant ses pages, illustrant l'organisation du wiki en espaces séparés"
+  after: "## Qu'est-ce que Docmost, concrètement"
+
+- output: docmost-runbook.png
+  url: "http://localhost:3000/s/infrastructure/p/__RUNBOOK_SLUG__"
+  auth: docmost-docker-wiki-collaboratif-temps-reel
+  width: 1440
+  height: 900
+  wait_for: document.body.innerText.includes('panne du switch principal')
+  wait: 2500
+  alt: "Runbook de panne réseau dans Docmost avec les sections Symptômes, Étapes de diagnostic et Procédure de basculement sous forme de liste à cocher"
+  after: "## Cas d'usage pour ton homelab ou ton équipe"
