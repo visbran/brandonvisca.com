@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
 # Dernière mise à jour : 2026-12-25
-# Total articles : 288
+# Total articles : 289
+
+## Postfix OAuth2 vers Microsoft 365 : le relais qui tient
+URL: https://brandonvisca.com/relais-postfix-oauth2-microsoft-365/
+Description: Relais Postfix OAuth2 vers Microsoft 365 sous Debian 12 : droits du jeton dans le chroot, configuration sasl-xoauth2, tests et supervision.
+Tags: linux, sysadmin, messagerie, avance
+Publié: 2026-12-25T14:29:51+01:00
 
 ## Docmost Docker : un wiki d'équipe en édition collaborative temps réel
 URL: https://brandonvisca.com/docmost-docker-wiki-collaboratif-temps-reel/
