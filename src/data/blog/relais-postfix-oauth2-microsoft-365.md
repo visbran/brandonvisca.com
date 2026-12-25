@@ -374,6 +374,8 @@ runuser -u postfix -- test -w /var/spool/postfix/etc/tokens && echo ecriture-ok
 
 Si la plateforme génère `main.cf` depuis des gabarits, ce qui est fréquent sur les appliances et les IPBX, la configuration du relais va dans le gabarit, pas dans `main.cf` : la prochaine régénération efface tout le reste.
 
+💡 À lire aussi : [Relais Postfix OAuth2 : cinq minutes après le redémarrage](/postfix-oauth2-post-mortem-relais/), dans la même veine que cet article.
+
 ## Ce que ce guide ne couvre pas
 
 Debian 13 : non testé. Le flux client credentials (application sans utilisateur, sans device flow) : non testé, alors qu'il éviterait l'expiration par inactivité. Les limites d'envoi de Microsoft 365 sur SMTP AUTH : touchées une fois lors d'une reprise de file, sans mesure. Un volume d'envoi important : ce relais envoie quelques dizaines de mails par jour au plus. La procédure de régénération du jeton quand le device flow tombe sur une MFA ou un accès conditionnel : faite à la main, pas documentée ici. Le comportement de `sasl-xoauth2` sur plusieurs comptes en parallèle : un seul compte sur ce relais Postfix OAuth2.
