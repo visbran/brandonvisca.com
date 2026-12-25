@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-24
-# Total articles : 287
+# Dernière mise à jour : 2026-12-25
+# Total articles : 288
+
+## Docmost Docker : un wiki d'équipe en édition collaborative temps réel
+URL: https://brandonvisca.com/docmost-docker-wiki-collaboratif-temps-reel/
+Description: Docmost en Docker : wiki collaboratif open source avec édition temps réel, commentaires et permissions, une alternative à Notion et Confluence.
+Tags: auto-hebergement, wiki, reverse-proxy, intermediaire
+Publié: 2026-12-25T11:01:03+01:00
 
 ## Blocky DNS Docker : un bloqueur de pub ultra léger en un seul binaire
 URL: https://brandonvisca.com/blocky-docker-dns-bloquant-leger/
