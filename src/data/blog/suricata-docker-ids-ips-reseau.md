@@ -125,6 +125,8 @@ La première commande télécharge les règles, la seconde demande à Suricata d
 
 💡 À lire aussi : [Tinyauth Docker : une authentification légère devant tes services](/tinyauth-docker-authentification-legere/), dans la même veine que cet article.
 
+💡 À lire aussi : [Infisical Docker : sortir les secrets de tes fichiers .env](/infisical-docker-gestion-secrets/), dans la même veine que cet article.
+
 ## Conclusion
 
 Suricata Docker est le moyen le plus simple de voir ce qui se passe sur ton réseau sans rien casser le premier jour. Commence en IDS, lis tes alertes pendant une semaine, règle les faux positifs, et ne bloque qu'ensuite.
