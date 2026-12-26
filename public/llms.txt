@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-25
-# Total articles : 290
+# Dernière mise à jour : 2026-12-26
+# Total articles : 291
+
+## Infisical Docker : sortir les secrets de tes fichiers .env
+URL: https://brandonvisca.com/infisical-docker-gestion-secrets/
+Description: Infisical Docker : déploie ce gestionnaire de secrets open source avec Docker Compose, remplace tes .env et connecte-le à ta CI/CD.
+Tags: securite, docker, ci-cd, hardening, intermediaire
+Publié: 2026-12-26T11:02:19+01:00
 
 ## Relais Postfix OAuth2 : cinq minutes après le redémarrage
 URL: https://brandonvisca.com/postfix-oauth2-post-mortem-relais/
