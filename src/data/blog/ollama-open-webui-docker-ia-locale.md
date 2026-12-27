@@ -157,6 +157,8 @@ Si tu exposes l'API d'Ollama à plusieurs applications internes de ton homelab, 
 
 Il faut aussi connaître les limites. Un modèle local reste moins capable sur du raisonnement complexe ou des connaissances très récentes que les plus gros modèles propriétaires accessibles uniquement en ligne, c'est le compromis entre confidentialité et puissance brute. Chaque modèle supplémentaire occupe aussi plusieurs gigaoctets sur disque, pense à surveiller l'espace disponible sur le volume `ollama-data` si tu accumules les versions.
 
+💡 À lire aussi : [Penpot Docker : concevoir des interfaces sans Figma](/penpot-docker-alternative-figma/), dans la même veine que cet article.
+
 ## Conclusion
 
 Ollama et Open WebUI Docker donnent accès à une vraie expérience de chat IA, sans dépendre d'un fournisseur cloud ni envoyer tes données ailleurs que sur ton propre serveur. L'installation tient en un fichier compose, la prise en main se fait en quelques minutes, et le choix du modèle reste entièrement entre tes mains. Lance la stack, télécharge un premier modèle, et juge par toi-même si ton usage quotidien de ChatGPT peut basculer en local.
