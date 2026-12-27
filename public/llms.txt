@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-26
-# Total articles : 291
+# Dernière mise à jour : 2026-12-27
+# Total articles : 292
+
+## Penpot Docker : concevoir des interfaces sans Figma
+URL: https://brandonvisca.com/penpot-docker-alternative-figma/
+Description: Installe Penpot Docker en self-hosted avec le docker-compose.yaml officiel, configure PENPOT_PUBLIC_URI et importe tes maquettes Figma sans soucis.
+Tags: docker, intermediaire
+Publié: 2026-12-27T11:01:03+01:00
 
 ## Infisical Docker : sortir les secrets de tes fichiers .env
 URL: https://brandonvisca.com/infisical-docker-gestion-secrets/
