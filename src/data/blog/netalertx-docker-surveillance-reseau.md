@@ -143,6 +143,8 @@ Si tu veux pousser l'analyse plus loin que "qui est connecté", par exemple voir
 
 **Trop de bruit, une alerte à chaque redémarrage de routeur.** Utilise les Workflows pour archiver automatiquement les appareils qui disparaissent puis réapparaissent sous 24 heures au lieu de générer une alerte à chaque cycle.
 
+💡 À lire aussi : [LibreNMS Docker : la supervision réseau qui découvre tes équipements seule](/librenms-docker-supervision-reseau-snmp/), dans la même veine que cet article.
+
 ## Conclusion
 
 NetAlertX docker fait le travail qu'aucune box internet ne fait correctement de base : te dire, sans que tu aies à demander, qui est connecté chez toi en ce moment. Le réglage le plus important à retenir, c'est le mode réseau host, sans lui rien ne fonctionne. Une fois ce point réglé et le sous-réseau correctement renseigné dans `SCAN_SUBNETS`, le reste tient en quelques clics dans l'interface web.
