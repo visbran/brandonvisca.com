@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-27
-# Total articles : 292
+# Dernière mise à jour : 2026-12-28
+# Total articles : 293
+
+## LibreNMS Docker : la supervision réseau qui découvre tes équipements seule
+URL: https://brandonvisca.com/librenms-docker-supervision-reseau-snmp/
+Description: LibreNMS Docker : autodiscovery SNMP, dashboards et alertes pour superviser ton réseau, avec un comparatif LibreNMS vs Zabbix pour bien choisir.
+Tags: docker, reseau, monitoring, dashboard, intermediaire
+Publié: 2026-12-28T11:00:58+01:00
 
 ## Penpot Docker : concevoir des interfaces sans Figma
 URL: https://brandonvisca.com/penpot-docker-alternative-figma/
