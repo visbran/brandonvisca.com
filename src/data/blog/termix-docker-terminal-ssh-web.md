@@ -212,6 +212,8 @@ docker compose pull
 docker compose up -d
 ```
 
+💡 À lire aussi : [Apache Guacamole Docker : RDP, VNC et SSH dans un onglet du navigateur](/guacamole-docker-rdp-vnc-ssh-navigateur/), dans la même veine que cet article.
+
 ## Conclusion
 
 Termix Docker n'est pas qu'un terminal SSH de plus dans ton navigateur. C'est un point d'entrée unique vers tout ton parc de serveurs, avec le bureau à distance, le gestionnaire de fichiers et la supervision Docker en bonus, sans jamais faire transiter tes identifiants par un cloud tiers. Face à Termius, le compromis est clair : tu maintiens un conteneur de plus, mais tu gardes la main sur où vivent tes clés et tes mots de passe, sans facture mensuelle qui grimpe avec le nombre d'utilisateurs.
