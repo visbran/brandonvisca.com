@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-28
-# Total articles : 293
+# Dernière mise à jour : 2026-12-29
+# Total articles : 294
+
+## Apache Guacamole Docker : RDP, VNC et SSH dans un onglet du navigateur
+URL: https://brandonvisca.com/guacamole-docker-rdp-vnc-ssh-navigateur/
+Description: Apache Guacamole Docker permet RDP, VNC et SSH depuis un navigateur, sans client installé. Installation Docker Compose pas à pas.
+Tags: linux, docker, ssh, reverse-proxy, intermediaire
+Publié: 2026-12-29T11:01:44+01:00
 
 ## LibreNMS Docker : la supervision réseau qui découvre tes équipements seule
 URL: https://brandonvisca.com/librenms-docker-supervision-reseau-snmp/
