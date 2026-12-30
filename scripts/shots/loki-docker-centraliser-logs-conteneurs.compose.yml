@@ -1,0 +1,232 @@
+# Instance jetable pour les captures de l'article Loki Docker.
+# Datasource Loki et dashboard de démo provisionnés au démarrage, pas de clic requis.
+services:
+  loki:
+    image: grafana/loki:3.7.11
+    container_name: loki
+    command: -config.file=/etc/loki/local-config.yaml
+    configs:
+      - source: loki-config
+        target: /etc/loki/local-config.yaml
+    volumes:
+      - loki_data:/loki
+    networks: [logging]
+
+  alloy:
+    image: grafana/alloy:v1.23.0
+    container_name: alloy
+    command: run --server.http.listen-addr=0.0.0.0:12345 /etc/alloy/config.alloy
+    configs:
+      - source: alloy-config
+        target: /etc/alloy/config.alloy
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    ports: ["12345:12345"]
+    depends_on: [loki]
+    networks: [logging]
+
+  grafana:
+    image: grafana/grafana:13.4.1
+    container_name: grafana
+    environment:
+      - GF_SECURITY_ADMIN_USER=admin
+      - GF_SECURITY_ADMIN_PASSWORD=demo-captures-2026
+      - GF_AUTH_ANONYMOUS_ENABLED=false
+      - GF_ANALYTICS_REPORTING_ENABLED=false
+      - GF_ANALYTICS_CHECK_FOR_UPDATES=false
+      - GF_ANALYTICS_CHECK_FOR_PLUGIN_UPDATES=false
+      - GF_NEWS_NEWS_FEED_ENABLED=false
+    ports: ["3000:3000"]
+    volumes:
+      - grafana_data:/var/lib/grafana
+    configs:
+      - source: grafana-datasource
+        target: /etc/grafana/provisioning/datasources/loki.yaml
+      - source: grafana-dashboard-provider
+        target: /etc/grafana/provisioning/dashboards/default.yaml
+      - source: grafana-dashboard-json
+        target: /etc/grafana/provisioning/dashboards/json/logs-docker.json
+    depends_on: [loki]
+    networks: [logging]
+
+  # Conteneurs de démo, pour que les dashboards ne soient pas vides
+  web-frontend:
+    image: nginx:1.29-alpine
+    container_name: web-frontend
+    networks: [logging]
+
+  cache-redis:
+    image: redis:8-alpine
+    container_name: cache-redis
+    networks: [logging]
+
+  api-backend:
+    image: alpine:3.21
+    container_name: api-backend
+    networks: [logging]
+    command: >
+      sh -c "i=0; while true; do i=$$((i+1));
+      if [ $$((i % 5)) -eq 0 ]; then
+      echo '{\"level\":\"error\",\"msg\":\"connexion base de donnees impossible\",\"code\":500,\"service\":\"api-backend\"}';
+      else
+      echo '{\"level\":\"info\",\"msg\":\"requete traitee\",\"path\":\"/api/health\",\"code\":200,\"service\":\"api-backend\"}';
+      fi; sleep 1; done"
+
+  worker-queue:
+    image: alpine:3.21
+    container_name: worker-queue
+    networks: [logging]
+    command: >
+      sh -c "i=0; while true; do i=$$((i+1));
+      if [ $$((i % 7)) -eq 0 ]; then
+      echo \"ERROR tache echouee apres 3 tentatives (id=$$i)\";
+      else
+      echo \"INFO tache terminee (id=$$i)\";
+      fi; sleep 1; done"
+
+volumes:
+  loki_data:
+  grafana_data:
+
+networks:
+  logging:
+    driver: bridge
+
+configs:
+  loki-config:
+    content: |
+      auth_enabled: false
+
+      server:
+        http_listen_port: 3100
+
+      common:
+        path_prefix: /loki
+        storage:
+          filesystem:
+            chunks_directory: /loki/chunks
+            rules_directory: /loki/rules
+        replication_factor: 1
+        ring:
+          kvstore:
+            store: inmemory
+
+      schema_config:
+        configs:
+          - from: 2024-01-01
+            store: tsdb
+            object_store: filesystem
+            schema: v13
+            index:
+              prefix: index_
+              period: 24h
+
+      limits_config:
+        retention_period: 720h
+
+  alloy-config:
+    content: |
+      discovery.docker "containers" {
+        host = "unix:///var/run/docker.sock"
+      }
+
+      discovery.relabel "containers" {
+        targets = discovery.docker.containers.targets
+
+        rule {
+          source_labels = ["__meta_docker_container_name"]
+          regex         = "/(.*)"
+          target_label  = "container"
+        }
+
+        rule {
+          source_labels = ["__meta_docker_container_log_stream"]
+          target_label  = "stream"
+        }
+      }
+
+      loki.source.docker "default" {
+        host          = "unix:///var/run/docker.sock"
+        targets       = discovery.docker.containers.targets
+        relabel_rules = discovery.relabel.containers.rules
+        forward_to    = [loki.write.default.receiver]
+        labels = {
+          job = "docker",
+        }
+      }
+
+      loki.write "default" {
+        endpoint {
+          url = "http://loki:3100/loki/api/v1/push"
+        }
+      }
+
+  grafana-datasource:
+    content: |
+      apiVersion: 1
+      datasources:
+        - name: Loki
+          type: loki
+          uid: loki
+          access: proxy
+          url: http://loki:3100
+          isDefault: true
+          jsonData:
+            maxLines: 1000
+
+  grafana-dashboard-provider:
+    content: |
+      apiVersion: 1
+      providers:
+        - name: default
+          orgId: 1
+          folder: ''
+          type: file
+          disableDeletion: true
+          updateIntervalSeconds: 10
+          allowUiUpdates: false
+          options:
+            path: /etc/grafana/provisioning/dashboards/json
+
+  grafana-dashboard-json:
+    content: |
+      {
+        "uid": "logs-docker",
+        "title": "Logs Docker",
+        "timezone": "browser",
+        "schemaVersion": 39,
+        "version": 1,
+        "refresh": "10s",
+        "time": { "from": "now-15m", "to": "now" },
+        "panels": [
+          {
+            "id": 1,
+            "type": "logs",
+            "title": "Flux de logs de tous les conteneurs",
+            "gridPos": { "h": 12, "w": 24, "x": 0, "y": 0 },
+            "datasource": { "type": "loki", "uid": "loki" },
+            "options": { "showTime": true, "sortOrder": "Descending", "wrapLogMessage": true },
+            "targets": [
+              {
+                "datasource": { "type": "loki", "uid": "loki" },
+                "expr": "{job=\"docker\"}",
+                "refId": "A"
+              }
+            ]
+          },
+          {
+            "id": 2,
+            "type": "timeseries",
+            "title": "Erreurs par minute, tous conteneurs",
+            "gridPos": { "h": 8, "w": 24, "x": 0, "y": 12 },
+            "datasource": { "type": "loki", "uid": "loki" },
+            "targets": [
+              {
+                "datasource": { "type": "loki", "uid": "loki" },
+                "expr": "sum(count_over_time({job=\"docker\"} |= \"error\" [1m]))",
+                "refId": "A"
+              }
+            ]
+          }
+        ]
+      }

@@ -1,0 +1,26 @@
+# Instance jetable : voir loki-docker-centraliser-logs-conteneurs.compose.yml
+- output: loki-dashboard-logs.png
+  url: http://localhost:3000/d/logs-docker/logs-docker?orgId=1&from=now-15m&to=now
+  auth: loki-docker-centraliser-logs-conteneurs
+  width: 1440
+  height: 900
+  wait: 5000
+  alt: "Tableau de bord Grafana affichant le flux de logs centralisé de tous les conteneurs Docker et le nombre d'erreurs par minute"
+  after: "Loki Docker : pourquoi centraliser les logs de tes conteneurs"
+
+- output: loki-alloy-composants.png
+  url: http://localhost:12345/
+  width: 1440
+  height: 900
+  wait: 3000
+  alt: "Interface de débogage de Grafana Alloy listant les composants discovery.docker et loki.source.docker avec un état de santé sain"
+  after: "Collecter les logs des conteneurs avec Grafana Alloy"
+
+- output: loki-grafana-datasource.png
+  url: http://localhost:3000/connections/datasources/edit/loki
+  auth: loki-docker-centraliser-logs-conteneurs
+  width: 1440
+  height: 900
+  wait: 2000
+  alt: "Page de configuration de la source de données Loki dans Grafana, provisionnée automatiquement avec l'URL http://loki:3100"
+  after: "Collecter les logs des conteneurs avec Grafana Alloy"
