@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-29
-# Total articles : 294
+# Dernière mise à jour : 2026-12-30
+# Total articles : 295
+
+## Grafana Loki Docker : centraliser les logs de tes conteneurs avec LogQL
+URL: https://brandonvisca.com/loki-docker-centraliser-logs-conteneurs/
+Description: Loki Docker pas à pas : centraliser les logs de tes conteneurs, interroger avec LogQL, et pourquoi Promtail est remplacé par Grafana Alloy.
+Tags: docker, monitoring, dashboard, intermediaire
+Publié: 2026-12-30T11:03:33+01:00
 
 ## Apache Guacamole Docker : RDP, VNC et SSH dans un onglet du navigateur
 URL: https://brandonvisca.com/guacamole-docker-rdp-vnc-ssh-navigateur/
