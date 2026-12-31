@@ -8,7 +8,7 @@ tags:
   - macos
   - productivite
   - debutant
-featured: true
+featured: false
 draft: false
 focusKeyword: rcmd alternative cmd+tab mac
 faqs:

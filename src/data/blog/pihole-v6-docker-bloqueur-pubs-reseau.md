@@ -9,7 +9,7 @@ tags:
   - docker
   - dns
   - intermediaire
-featured: false
+featured: true
 draft: false
 focusKeyword: pi-hole v6
 faqs:

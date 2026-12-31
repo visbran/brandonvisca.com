@@ -10,7 +10,7 @@ tags:
   - sysadmin
   - docker
   - intermediaire
-featured: true
+featured: false
 draft: false
 focusKeyword: Extensions Raycast
 faqs:

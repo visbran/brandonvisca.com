@@ -7,7 +7,7 @@ author: Brandon
 tags:
   - docker
   - intermediaire
-featured: false
+featured: true
 draft: false
 focusKeyword: open webui docker
 faqs:

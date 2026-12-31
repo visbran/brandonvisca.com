@@ -11,7 +11,7 @@ tags:
   - ssh
   - guide
   - terminal
-featured: true
+featured: false
 draft: false
 focusKeyword: termius
 faqs:

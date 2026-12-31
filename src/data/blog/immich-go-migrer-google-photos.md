@@ -10,7 +10,7 @@ tags:
   - stockage
   - sauvegarde
   - intermediaire
-featured: false
+featured: true
 draft: false
 focusKeyword: immich-go
 faqs:

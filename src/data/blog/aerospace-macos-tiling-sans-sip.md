@@ -8,7 +8,7 @@ tags:
   - macos
   - tiling
   - intermediaire
-featured: false
+featured: true
 draft: false
 focusKeyword: aerospace macos
 faqs:

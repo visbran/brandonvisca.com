@@ -9,7 +9,7 @@ tags:
   - linux
   - guide
   - intermediaire
-featured: true
+featured: false
 draft: false
 focusKeyword: sendme
 faqs:

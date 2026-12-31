@@ -10,7 +10,7 @@ tags:
   - docker
   - guide
   - debutant
-featured: true
+featured: false
 draft: false
 focusKeyword: Uptime Kuma
 faqs:

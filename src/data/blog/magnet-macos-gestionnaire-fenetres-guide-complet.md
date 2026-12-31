@@ -8,7 +8,7 @@ tags:
   - productivite
   - debutant
   - guide
-featured: true
+featured: false
 draft: false
 focusKeyword: magnet macos
 faqs:

@@ -11,7 +11,7 @@ tags:
   - reverse-proxy
   - wireguard
   - intermediaire
-featured: false
+featured: true
 draft: false
 focusKeyword: pangolin docker
 faqs:

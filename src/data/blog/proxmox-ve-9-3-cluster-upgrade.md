@@ -9,7 +9,7 @@ tags:
   - sauvegarde
   - monitoring
   - intermediaire
-featured: false
+featured: true
 draft: false
 focusKeyword: proxmox ve 9.3
 faqs:
