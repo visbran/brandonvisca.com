@@ -443,3 +443,9 @@ Le nom reste la marque (header, footer, onglets hors articles, JSON-LD) pour les
 - `PostDetails.astro` : la navigation chronologique précédent / suivant est remplacée par 2 articles proches, choisis par tags communs (secondaire partagé = 3 points, primaire = 1, méta-tags de niveau ignorés, puis le plus récent). Bloc masqué si aucun article ne partage de tag.
 - Les sections `## Articles connexes` rédigées dans le corps sont retirées (63 articles) : jugées trop lourdes pour le lecteur. `scripts/add-internal-links.py`, qui les générait, est supprimé.
 - `PostDetails.astro` : tags affichés une seule fois, en haut de l'article ; la rangée du bas ne garde que les liens de partage (2026-10-15).
+
+### Favicon : monogramme BV (2026-12-31)
+
+- `public/favicon.svg` : monogramme « BV » (`#e6e9ee` et `#4a9fe8` sur `#10131a`) à la place de la flamme du thème, trop proche du logo Tinder. En cas de merge upstream, garder notre version.
+- `public/apple-touch-icon.png` et `-precomposed.png` (180×180, fond plein sans arrondi, iOS le fait) : dérivés du SVG, aussi utilisés comme logo du JSON-LD.
+- `public/favicon.ico` *(nouveau)* : 16, 32 et 48 px, pour les clients qui ne lisent pas le SVG.
