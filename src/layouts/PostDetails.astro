@@ -473,6 +473,7 @@ const relatedPosts = posts
     };
 
     // Bande de lecture : du haut (sous le header) au tiers supérieur.
+    const BAND_TOP = 80;
     const visible = new Set<string>();
     const headingObserver = new IntersectionObserver(
       entries => {
@@ -486,10 +487,14 @@ const relatedPosts = posts
           return;
         }
         // Aucun titre dans la bande : le dernier passé au-dessus reste actif.
-        const above = headings.filter(h => h.getBoundingClientRect().top < 0);
+        // Même limite que la bande, sinon le titre qui vient d'en sortir (encore
+        // sous le header) est ignoré et le surlignage recule d'une section.
+        const above = headings.filter(
+          h => h.getBoundingClientRect().top < BAND_TOP
+        );
         if (above.length) setActive(above[above.length - 1].id);
       },
-      { rootMargin: "-80px 0px -66% 0px" }
+      { rootMargin: `-${BAND_TOP}px 0px -66% 0px` }
     );
     headings.forEach(h => headingObserver.observe(h));
 

@@ -449,3 +449,7 @@ Le nom reste la marque (header, footer, onglets hors articles, JSON-LD) pour les
 - `public/favicon.svg` : monogramme « BV » (`#e6e9ee` et `#4a9fe8` sur `#10131a`) à la place de la flamme du thème, trop proche du logo Tinder. En cas de merge upstream, garder notre version.
 - `public/apple-touch-icon.png` et `-precomposed.png` (180×180, fond plein sans arrondi, iOS le fait) : dérivés du SVG, aussi utilisés comme logo du JSON-LD.
 - `public/favicon.ico` *(nouveau)* : 16, 32 et 48 px, pour les clients qui ne lisent pas le SVG.
+
+### Sommaire latéral : surlignage qui reculait d'une section (2026-12-31)
+
+- `PostDetails.astro` : un titre sort de la bande de lecture à 80 px du haut, mais le repli ne le comptait comme passé qu'à 0 px, donc la section précédente se rallumait. Les deux seuils partagent maintenant `BAND_TOP`.
