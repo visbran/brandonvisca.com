@@ -231,6 +231,8 @@ Automatise cette commande via une tâche cron quotidienne, et copie le résultat
 
 **Besoin d'observer ce qui se passe en temps réel pendant un diagnostic ?** Plutôt que de répéter `docker compose logs -f` sur chaque service, [Dozzle](/dozzle-docker-visionneuse-logs-web/) affiche les logs de tous tes conteneurs dans une interface web unique, pratique quand tu débogues plusieurs stacks à la fois sur le même serveur.
 
+💡 À lire aussi : [Firefly III Docker : budget par enveloppes, règles et import CSV](/firefly-iii-docker-personal-finance/), dans la même veine que cet article.
+
 ## Conclusion
 
 Ghostfolio Docker comble un vide assez net entre le tableur fait maison et les applis mobiles qui monétisent tes données financières. Trois conteneurs, un fichier `.env` bien rempli, et tu obtiens un suivi de patrimoine complet, multi-devises, avec un calcul de performance sérieux, sans jamais faire remonter un seul chiffre vers un tiers.
