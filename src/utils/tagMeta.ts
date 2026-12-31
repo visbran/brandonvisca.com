@@ -297,6 +297,36 @@ export const TAG_META: Record<string, TagMeta> = {
     description:
       "Tous les articles sur la barre de menus macOS : calendriers, moniteurs système et utilitaires pour enrichir la menu bar du Mac.",
   },
+  wiki: {
+    title: `Wiki : Guides et tutoriels | ${SITE.title}`,
+    description:
+      "Tous les articles sur les wikis et bases de connaissances auto-hébergés : BookStack, Outline, Docmost et TriliumNext avec Docker.",
+  },
+  glpi: {
+    title: `GLPI : Guides et tutoriels | ${SITE.title}`,
+    description:
+      "Tous les articles sur GLPI et l'ITSM auto-hébergé : gestion de parc, inventaire avec GLPI Agent, et alternatives iTop et Zammad.",
+  },
+  tiling: {
+    title: `Tiling : Gestionnaires de fenêtres macOS et Linux | ${SITE.title}`,
+    description:
+      "Tous les articles sur les tiling window managers : AeroSpace, Amethyst et Yabai sur macOS, Hyprland sous Linux.",
+  },
+  radarr: {
+    title: `Radarr : Guides et tutoriels | ${SITE.title}`,
+    description:
+      "Tous les articles sur Radarr : gestion automatique des films avec Docker, indexeurs Prowlarr et sous-titres Bazarr.",
+  },
+  sonarr: {
+    title: `Sonarr : Guides et tutoriels | ${SITE.title}`,
+    description:
+      "Tous les articles sur Sonarr : gestion automatique des séries TV avec Docker, indexeurs Prowlarr et sous-titres Bazarr.",
+  },
+  zsh: {
+    title: `Zsh : Guides et tutoriels | ${SITE.title}`,
+    description:
+      "Tous les articles sur Zsh : Oh My Zsh, Powerlevel10k, plugins essentiels et configuration du .zshrc sur macOS et Linux.",
+  },
 };
 
 /**
