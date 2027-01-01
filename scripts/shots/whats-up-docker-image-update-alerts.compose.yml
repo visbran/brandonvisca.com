@@ -1,0 +1,42 @@
+# Instance jetable pour les captures de l'article Whats Up Docker (WUD).
+services:
+  wud:
+    container_name: wud
+    image: getwud/wud:9.13.0
+    ports: ["3000:3000"]
+    volumes:
+      - wud-store:/store
+      - /var/run/docker.sock:/var/run/docker.sock:ro
+    environment:
+      - TZ=Europe/Paris
+      - WUD_AUTH_ADMIN_USER=admin
+      - WUD_AUTH_ADMIN_PASSWORD=demo-captures-2026
+      # Trigger manuel : pas d'exécution auto, juste de quoi afficher le bouton "Update".
+      - WUD_TRIGGER_DOCKER_AUTOUPDATE_AUTO=false
+    labels:
+      - wud.watch=false
+  # Conteneurs de démo surveillés par WUD, épinglés sur un tag désormais dépassé
+  # pour que le tableau de bord affiche de vraies mises à jour disponibles.
+  web-frontend:
+    container_name: web-frontend
+    image: nginx:1.24.0
+    labels:
+      - wud.watch=true
+      - wud.tag.include=^\d+\.\d+(\.\d+)?$$
+  cache-redis:
+    container_name: cache-redis
+    image: redis:7.0.0
+    labels:
+      - wud.watch=true
+      - wud.tag.include=^\d+\.\d+(\.\d+)?$$
+  base-postgres:
+    container_name: base-postgres
+    image: postgres:15.4
+    environment:
+      - POSTGRES_PASSWORD=demo-captures-2026
+    labels:
+      - wud.watch=true
+      - wud.tag.include=^\d+\.\d+(\.\d+)?$$
+
+volumes:
+  wud-store:

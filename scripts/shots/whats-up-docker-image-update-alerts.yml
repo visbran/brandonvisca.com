@@ -1,0 +1,59 @@
+# Instance jetable : voir whats-up-docker-image-update-alerts.compose.yml
+- output: wud-tableau-de-bord.png
+  url: http://localhost:3000/
+  auth: whats-up-docker-image-update-alerts
+  width: 1440
+  height: 900
+  wait_for: document.body.innerText.includes('updates available')
+  wait: 1500
+  alt: "Tableau de bord de Whats Up Docker indiquant 3 mises à jour disponibles parmi les conteneurs surveillés"
+  after: "## Installation : Docker Compose, port 3000 et premier lancement"
+
+- output: wud-detail-conteneur.png
+  url: http://localhost:3000/containers
+  auth: whats-up-docker-image-update-alerts
+  width: 1440
+  height: 900
+  wait_for: document.body.innerText.includes('web-frontend')
+  wait: 1000
+  javascript: |
+    new Promise(done => {
+      const panelOpen = () => document.body.innerText.includes('Digest');
+      const openPanel = (attempt) => {
+        if (panelOpen() || attempt > 5) { setTimeout(clickTriggers, 300); return; }
+        const el = [...document.querySelectorAll('*')].find(e => e.children.length === 0 && e.textContent.trim() === 'web-frontend');
+        if (el) el.click();
+        setTimeout(() => openPanel(attempt + 1), 900);
+      };
+      const triggersOpen = () => document.body.innerText.includes('threshold');
+      const clickTriggers = (attempt) => {
+        if (triggersOpen() || attempt > 5) { setTimeout(done, 500); return; }
+        const tab = [...document.querySelectorAll('button')].find(b => b.textContent.trim() === 'Triggers');
+        if (tab) tab.click();
+        setTimeout(() => clickTriggers((attempt || 0) + 1), 700);
+      };
+      openPanel(0);
+    })
+  alt: "Détail du conteneur web-frontend dans Whats Up Docker, onglet Triggers listant les notifications configurées"
+  after: "## Configurer la surveillance : registres, triggers et notifications"
+
+- output: wud-dialogue-update.png
+  url: http://localhost:3000/containers
+  auth: whats-up-docker-image-update-alerts
+  width: 1440
+  height: 900
+  wait_for: document.body.innerText.includes('cache-redis')
+  wait: 1000
+  javascript: |
+    new Promise(done => {
+      const panelOpen = () => document.body.innerText.includes('Digest');
+      const openPanel = (attempt) => {
+        if (panelOpen() || attempt > 5) { setTimeout(done, 500); return; }
+        const name = [...document.querySelectorAll('*')].find(e => e.children.length === 0 && e.textContent.trim() === 'cache-redis');
+        if (name) name.click();
+        setTimeout(() => openPanel(attempt + 1), 900);
+      };
+      openPanel(0);
+    })
+  alt: "Détail du conteneur cache-redis dans Whats Up Docker, avec le tag actuel, la version disponible et le bouton de mise à jour manuelle"
+  after: "## Le mode update : laisser WUD agir à ta place"
