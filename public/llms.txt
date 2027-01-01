@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2026-12-31
-# Total articles : 296
+# Dernière mise à jour : 2027-01-01
+# Total articles : 297
+
+## Whats Up Docker (WUD) : être alerté des nouvelles images, conteneur par conteneur
+URL: https://brandonvisca.com/whats-up-docker-image-update-alerts/
+Description: Whats Up Docker (WUD) surveille chaque conteneur, notifie les nouvelles images et peut même les déployer. Installation, config et comparatif.
+Tags: docker, monitoring, automation, intermediaire
+Publié: 2027-01-01T11:01:38+01:00
 
 ## Firefly III Docker : budget par enveloppes, règles et import CSV
 URL: https://brandonvisca.com/firefly-iii-docker-personal-finance/
