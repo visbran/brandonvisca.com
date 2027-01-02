@@ -1,7 +1,13 @@
 # Brandon Visca
 # Blog tech francophone : homelab, auto-hébergement, Linux, macOS et indépendance numérique.
-# Dernière mise à jour : 2027-01-01
-# Total articles : 297
+# Dernière mise à jour : 2027-01-02
+# Total articles : 298
+
+## Seafile Docker : synchronisation par bibliothèques et déduplication côté client
+URL: https://brandonvisca.com/seafile-docker-file-sync-server/
+Description: Seafile Docker : installe ce serveur de synchronisation par bibliothèques, avec déduplication côté client, face à Nextcloud et Syncthing.
+Tags: docker, auto-hebergement, stockage, intermediaire
+Publié: 2027-01-02T11:02:58+01:00
 
 ## Whats Up Docker (WUD) : être alerté des nouvelles images, conteneur par conteneur
 URL: https://brandonvisca.com/whats-up-docker-image-update-alerts/
